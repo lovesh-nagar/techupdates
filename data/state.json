@@ -1,0 +1,8 @@
+{
+  "initialized": false,
+  "scan_count": 0,
+  "last_scan_at": null,
+  "seen_ids": {},
+  "seen_cves": {},
+  "notified_ids": {}
+}

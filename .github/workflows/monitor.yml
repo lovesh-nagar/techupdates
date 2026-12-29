@@ -1,0 +1,117 @@
+name: Monitor Vulnerabilities & Tech Updates
+
+on:
+  schedule:
+    # Runs every 15 minutes (GitHub Actions may apply slight jitter under load)
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run mode: scan (normal), test_email (send test alert), or digest (send latest summary)"
+        required: true
+        default: "scan"
+        type: choice
+        options:
+          - scan
+          - test_email
+          - digest
+      notify_initial:
+        description: "Send alerts even if this is the very first baseline run"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: techupdates-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository (main)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore previous state from data branch
+        run: |
+          mkdir -p data
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data --depth=1
+            for f in alerts.json status.json state.json; do
+              if git cat-file -e "origin/data:$f" 2>/dev/null; then
+                git show "origin/data:$f" > "data/$f"
+              fi
+            done
+            echo "Restored state from origin/data"
+          else
+            echo "No existing data branch found; starting fresh baseline."
+          fi
+
+      - name: Run vulnerability & tech update monitor
+        env:
+          # Email Provider (set whichever provider you choose in GitHub Repository Secrets)
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          SMTP_USE_SSL: ${{ secrets.SMTP_USE_SSL }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          # Optional integrations
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL || 'https://techupdates.netlify.app' }}
+          SITE_NAME: ${{ vars.SITE_NAME || 'TechUpdates Sentinel' }}
+          INITIAL_RUN_NOTIFY: ${{ inputs.notify_initial || 'false' }}
+        run: |
+          MODE="${{ github.event.inputs.mode || 'scan' }}"
+          echo "Executing monitor in mode: $MODE"
+          if [ "$MODE" = "test_email" ]; then
+            python scripts/monitor.py --test-email
+          elif [ "$MODE" = "digest" ]; then
+            python scripts/monitor.py --send-digest
+          else
+            python scripts/monitor.py
+          fi
+
+      - name: Publish updated feed & state to data branch
+        if: inputs.mode != 'test_email'
+        run: |
+          git config user.name "techupdates-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          WORK_DIR=$(mktemp -d)
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git worktree add "$WORK_DIR" origin/data
+          else
+            git worktree add --detach "$WORK_DIR"
+            (cd "$WORK_DIR" && git checkout --orphan data && git rm -rf . >/dev/null 2>&1 || true)
+          fi
+
+          cp data/alerts.json "$WORK_DIR/alerts.json"
+          cp data/status.json "$WORK_DIR/status.json"
+          cp data/state.json "$WORK_DIR/state.json"
+
+          cd "$WORK_DIR"
+          git add alerts.json status.json state.json
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "chore(data): update vulnerability feed $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push origin HEAD:refs/heads/data
+          fi

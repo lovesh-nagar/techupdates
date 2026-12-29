@@ -1,0 +1,12 @@
+{
+  "name": "techupdates-sentinel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Company vulnerability & tech update intelligence monitor with team email alerts and Netlify dashboard.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "echo \"Run Python tests with: python -m unittest discover -s tests -v\""
+  }
+}

@@ -1,0 +1,21 @@
+# Environment & secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local preview / temp artifacts
+preview-email.html
+.netlify/
+node_modules/

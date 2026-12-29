@@ -1,0 +1,112 @@
+{
+  "settings": {
+    "max_items_retained": 600,
+    "request_timeout_seconds": 20,
+    "user_agent": "Mozilla/5.0 (compatible; TechUpdatesSentinel/1.0; +https://github.com/lovesh-nagar/techupdates)",
+    "max_items_per_source": 35,
+    "nvd_lookback_hours": 12
+  },
+  "sources": [
+    {
+      "id": "zerodaybrief-latest",
+      "name": "ZeroDay Brief",
+      "url": "https://zerodaybrief.com/latest.php",
+      "type": "html_auto",
+      "category": "vulnerability",
+      "priority": 1,
+      "enabled": true,
+      "requested": true,
+      "description": "Early warning for zero-days and newly reported vulnerabilities, often before a CVE exists."
+    },
+    {
+      "id": "attackfeed-cve",
+      "name": "AttackFeed CVE Tracker",
+      "url": "https://www.attackfeed.com/cve",
+      "type": "html_auto",
+      "category": "vulnerability",
+      "priority": 1,
+      "enabled": true,
+      "requested": true,
+      "description": "Real-time CVE vulnerability feed enriched with NVD CVSS base scores and severity ratings."
+    },
+    {
+      "id": "attackfeed-news",
+      "name": "AttackFeed News",
+      "url": "https://www.attackfeed.com/category/news",
+      "type": "html_auto",
+      "category": "news",
+      "priority": 2,
+      "enabled": true,
+      "requested": true,
+      "description": "Hourly aggregated cybersecurity news from vetted industry sources."
+    },
+    {
+      "id": "cisa-advisories",
+      "name": "CISA Cybersecurity Advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "fallback_url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "type": "rss_with_html_fallback",
+      "category": "vulnerability",
+      "priority": 1,
+      "enabled": true,
+      "requested": true,
+      "description": "Official U.S. CISA cybersecurity advisories, alerts, and ICS security bulletins."
+    },
+    {
+      "id": "cisa-kev",
+      "name": "CISA KEV (Actively Exploited)",
+      "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "type": "cisa_kev",
+      "category": "vulnerability",
+      "priority": 1,
+      "enabled": true,
+      "requested": false,
+      "description": "Official Known Exploited Vulnerabilities catalog — highest-priority active threats."
+    },
+    {
+      "id": "nvd-recent",
+      "name": "NVD Recent CVEs",
+      "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+      "type": "nvd_api",
+      "category": "vulnerability",
+      "priority": 1,
+      "enabled": true,
+      "requested": false,
+      "min_cvss": 6.5,
+      "description": "Official NIST National Vulnerability Database API 2.0 (High & Critical newly published CVEs)."
+    },
+    {
+      "id": "thehackernews",
+      "name": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "type": "rss",
+      "category": "news",
+      "priority": 2,
+      "enabled": true,
+      "requested": false,
+      "description": "Breaking cybersecurity incidents, zero-day reporting, and threat research."
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "type": "rss",
+      "category": "news",
+      "priority": 2,
+      "enabled": true,
+      "requested": false,
+      "description": "Fast reporting on active exploits, ransomware, patches, and tech security news."
+    },
+    {
+      "id": "securityweek",
+      "name": "SecurityWeek",
+      "url": "https://feeds.feedburner.com/securityweek",
+      "type": "rss",
+      "category": "news",
+      "priority": 3,
+      "enabled": true,
+      "requested": false,
+      "description": "Enterprise vulnerability advisories, patch coverage, and cyber defense news."
+    }
+  ]
+}

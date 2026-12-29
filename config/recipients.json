@@ -1,0 +1,27 @@
+{
+  "organization": "Your Company Security Team",
+  "reply_to": "",
+  "updated_at": "2026-12-29T00:00:00Z",
+  "recipients": [
+    {
+      "email": "security-lead@yourcompany.com",
+      "name": "Lovesh Nagar",
+      "role": "Security Lead",
+      "active": false,
+      "categories": ["vulnerability", "news"],
+      "min_severity": "MEDIUM",
+      "keywords": [],
+      "notes": "Sample entry (inactive). Replace with your real office email and set active=true."
+    },
+    {
+      "email": "devops-team@yourcompany.com",
+      "name": "DevOps & Infra Team",
+      "role": "DevOps",
+      "active": false,
+      "categories": ["vulnerability"],
+      "min_severity": "HIGH",
+      "keywords": [],
+      "notes": "Sample entry (inactive). Receives High/Critical vulnerabilities only."
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TechUpdates Sentinel — Vulnerability &amp; Tech Alert Dashboard</title>
+  <meta name="description" content="Real-time company vulnerability intelligence, zero-day monitoring, CVE tracking, and team email alert management." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="M12 8v4"></path>
+              <path d="M12 16h.01"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title">TechUpdates <span class="brand-accent">Sentinel</span></div>
+            <div class="brand-sub">Company Vulnerability &amp; Tech Intelligence</div>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="status-pill" id="liveStatusPill" title="Last automated feed sync">
+            <span class="pulse-dot" id="liveStatusDot"></span>
+            <span id="liveStatusText">Syncing…</span>
+          </div>
+          <button class="btn btn-ghost" id="refreshBtn" title="Refresh live feed">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 2v6h-6"></path>
+              <path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path>
+              <path d="M3 22v-6h6"></path>
+              <path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path>
+            </svg>
+            <span>Refresh</span>
+          </button>
+          <button class="btn btn-ghost btn-icon" id="themeToggle" aria-label="Toggle light or dark theme" title="Toggle theme">
+            <svg id="themeIconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="5"></circle>
+              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
+            </svg>
+            <svg id="themeIconMoon" class="hidden" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary Navigation Tabs -->
+      <nav class="nav-tabs" aria-label="Dashboard sections">
+        <div class="nav-tabs-inner">
+          <button class="nav-tab active" data-tab="feed">
+            <span>Live Alerts</span>
+            <span class="tab-badge" id="tabBadgeFeed">0</span>
+          </button>
+          <button class="nav-tab" data-tab="cves">
+            <span>CVE Tracker</span>
+            <span class="tab-badge" id="tabBadgeCves">0</span>
+          </button>
+          <button class="nav-tab" data-tab="team">
+            <span>Team Emails</span>
+          </button>
+          <button class="nav-tab" data-tab="sources">
+            <span>Sources &amp; Health</span>
+          </button>
+          <button class="nav-tab" data-tab="setup">
+            <span>Setup Guide</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <!-- Sample Preview Warning Banner -->
+      <div class="banner banner-sample hidden" id="sampleBanner">
+        <div>
+          <strong>SAMPLE PREVIEW MODE</strong> — Showing illustrative placeholder entries so you can preview the dashboard layout. Real CVE alerts will load automatically after your first GitHub Actions scan.
+        </div>
+        <button class="btn btn-sm btn-outline" id="exitSampleBtn">Exit Preview</button>
+      </div>
+
+      <!-- Empty / Waiting for first scan banner -->
+      <div class="banner banner-info hidden" id="uninitializedBanner">
+        <div>
+          <strong>Ready for your first live scan!</strong> Push this repo to GitHub, add your office emails &amp; email provider secret, and run the <em>Monitor Vulnerabilities &amp; Tech Updates</em> workflow once.
+        </div>
+        <div class="banner-actions">
+          <button class="btn btn-sm btn-primary" id="previewSampleBtn">Preview Sample Layout</button>
+          <button class="btn btn-sm btn-outline" id="goToSetupBtn">Open Setup Guide</button>
+        </div>
+      </div>
+
+      <!-- ==================== TAB 1: LIVE ALERTS ==================== -->
+      <section class="tab-panel active" id="panel-feed">
+        <!-- KPI Strip -->
+        <div class="kpi-grid">
+          <div class="kpi-card kpi-critical">
+            <div class="kpi-label">Critical / Active KEV</div>
+            <div class="kpi-value" id="kpiCritical">0</div>
+            <div class="kpi-meta"><span id="kpiKev">0</span> actively exploited</div>
+          </div>
+          <div class="kpi-card kpi-high">
+            <div class="kpi-label">High Severity</div>
+            <div class="kpi-value" id="kpiHigh">0</div>
+            <div class="kpi-meta"><span id="kpiZeroDay">0</span> zero-day mentions</div>
+          </div>
+          <div class="kpi-card kpi-vulns">
+            <div class="kpi-label">Vulnerabilities</div>
+            <div class="kpi-value" id="kpiVulns">0</div>
+            <div class="kpi-meta"><span id="kpiCves">0</span> unique CVEs tracked</div>
+          </div>
+          <div class="kpi-card kpi-news">
+            <div class="kpi-label">Tech &amp; Cyber News</div>
+            <div class="kpi-value" id="kpiNews">0</div>
+            <div class="kpi-meta">Auto-scans every 15 min</div>
+          </div>
+        </div>
+
+        <!-- Severity Distribution Bar -->
+        <div class="card severity-bar-card">
+          <div class="severity-bar-head">
+            <span class="section-mini-title">Severity Distribution</span>
+            <div class="severity-legend">
+              <span><i class="dot dot-critical"></i> Critical (<b id="legCrit">0</b>)</span>
+              <span><i class="dot dot-high"></i> High (<b id="legHigh">0</b>)</span>
+              <span><i class="dot dot-medium"></i> Medium (<b id="legMed">0</b>)</span>
+              <span><i class="dot dot-low"></i> Low (<b id="legLow">0</b>)</span>
+            </div>
+          </div>
+          <div class="severity-meter" id="severityMeter">
+            <div class="meter-seg seg-critical" id="segCritical" style="width: 0%"></div>
+            <div class="meter-seg seg-high" id="segHigh" style="width: 0%"></div>
+            <div class="meter-seg seg-medium" id="segMedium" style="width: 0%"></div>
+            <div class="meter-seg seg-low" id="segLow" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="controls-card">
+          <div class="search-row">
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+              </svg>
+              <input type="search" id="searchInput" placeholder="Search CVEs (e.g. CVE-2026-...), vendors (Windows, Nginx), or keywords…" />
+            </div>
+            <select id="sourceFilter" class="select-input" aria-label="Filter by source">
+              <option value="all">All Sources</option>
+            </select>
+            <select id="sortSelect" class="select-input" aria-label="Sort alerts">
+              <option value="newest">Sort: Newest First</option>
+              <option value="severity">Sort: Highest Severity</option>
+              <option value="cvss">Sort: Highest CVSS</option>
+            </select>
+          </div>
+
+          <div class="filter-pills-row">
+            <div class="pill-group" id="categoryPills">
+              <button class="filter-pill active" data-cat="all">All</button>
+              <button class="filter-pill" data-cat="vulnerability">Vulnerabilities</button>
+              <button class="filter-pill" data-cat="kev">Active KEV</button>
+              <button class="filter-pill" data-cat="zeroday">Zero-Days</button>
+              <button class="filter-pill" data-cat="news">Tech News</button>
+            </div>
+            <div class="pill-group" id="severityPills">
+              <button class="filter-pill sev-pill active" data-sev="all">Any Severity</button>
+              <button class="filter-pill sev-pill" data-sev="CRITICAL">Critical</button>
+              <button class="filter-pill sev-pill" data-sev="HIGH">High</button>
+              <button class="filter-pill sev-pill" data-sev="MEDIUM">Medium</button>
+              <button class="filter-pill sev-pill" data-sev="LOW">Low</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="results-meta">
+          <span id="resultsCount">Showing 0 alerts</span>
+          <button class="link-btn hidden" id="clearFiltersBtn">Clear all filters</button>
+        </div>
+
+        <!-- Alerts Feed List -->
+        <div class="alerts-list" id="alertsList"></div>
+      </section>
+
+      <!-- ==================== TAB 2: CVE TRACKER ==================== -->
+      <section class="tab-panel" id="panel-cves">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">CVE Vulnerability Tracker</h2>
+            <p class="section-sub">Unique CVEs extracted automatically across ZeroDay Brief, AttackFeed, CISA, KEV &amp; NVD.</p>
+          </div>
+          <div class="search-box search-compact">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input type="search" id="cveSearchInput" placeholder="Filter CVE or vendor…" />
+          </div>
+        </div>
+        <div class="card table-card">
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>CVE ID</th>
+                  <th>Severity</th>
+                  <th>CVSS</th>
+                  <th>Status</th>
+                  <th>Summary</th>
+                  <th>Sources</th>
+                  <th>Links</th>
+                </tr>
+              </thead>
+              <tbody id="cveTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 3: TEAM EMAILS ==================== -->
+      <section class="tab-panel" id="panel-team">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Team Office Email Alerts</h2>
+            <p class="section-sub">Add your team's office emails with per-person severity, category &amp; tech-stack filters.</p>
+          </div>
+          <div class="mode-badge" id="teamModeBadge">Zero-Config GitHub Mode</div>
+        </div>
+
+        <!-- Admin Auth Bar (shown when Netlify server functions are enabled) -->
+        <div class="card admin-bar hidden" id="adminAuthCard">
+          <div>
+            <strong>Live Admin Sync Available</strong>
+            <span class="muted">Enter your <code>ADMIN_PASSWORD</code> to load, edit, and save straight to GitHub — or trigger an instant scan / test email.</span>
+          </div>
+          <div class="admin-auth-controls">
+            <input type="password" id="adminPasswordInput" class="text-input" placeholder="Admin password" />
+            <button class="btn btn-primary" id="adminUnlockBtn">Unlock Live Sync</button>
+            <button class="btn btn-outline hidden" id="triggerScanBtn">Run Scan Now</button>
+            <button class="btn btn-outline hidden" id="triggerTestEmailBtn">Send Test Email</button>
+          </div>
+        </div>
+
+        <div class="team-grid">
+          <!-- Add / Edit Member Form -->
+          <div class="card form-card">
+            <h3 class="card-title" id="recipientFormTitle">Add Team Member</h3>
+            <form id="recipientForm" novalidate>
+              <input type="hidden" id="editIndex" value="-1" />
+              <div class="form-group">
+                <label for="recEmail">Office Email *</label>
+                <input type="email" id="recEmail" class="text-input" placeholder="engineer@company.com" required />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="recName">Full Name</label>
+                  <input type="text" id="recName" class="text-input" placeholder="Lovesh Nagar" />
+                </div>
+                <div class="form-group">
+                  <label for="recRole">Team / Role</label>
+                  <input type="text" id="recRole" class="text-input" placeholder="Security / DevOps" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="recSeverity">Minimum Severity</label>
+                  <select id="recSeverity" class="select-input full-width">
+                    <option value="CRITICAL">CRITICAL only (Zero-day / KEV)</option>
+                    <option value="HIGH" selected>HIGH &amp; CRITICAL (Recommended)</option>
+                    <option value="MEDIUM">MEDIUM, HIGH &amp; CRITICAL</option>
+                    <option value="LOW">ALL (Including Low / Info)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Alert Types</label>
+                  <div class="checkbox-row">
+                    <label class="checkbox-label"><input type="checkbox" id="recCatVuln" checked /> Vulnerabilities</label>
+                    <label class="checkbox-label"><input type="checkbox" id="recCatNews" checked /> Tech News</label>
+                  </div>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="recKeywords">Tech-Stack Keywords <span class="muted">(optional, comma separated)</span></label>
+                <input type="text" id="recKeywords" class="text-input" placeholder="e.g. windows, aws, nginx, wordpress, react" />
+                <span class="field-hint">Leave blank to receive all matching severity alerts.</span>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="saveRecipientBtn">Add Email</button>
+                <button type="button" class="btn btn-ghost hidden" id="cancelEditBtn">Cancel</button>
+              </div>
+            </form>
+
+            <hr class="divider" />
+
+            <!-- Bulk Import -->
+            <div class="bulk-box">
+              <label for="bulkEmailsInput"><strong>Quick Bulk Add</strong> <span class="muted">(one email per line)</span></label>
+              <textarea id="bulkEmailsInput" class="text-input textarea" rows="3" placeholder="dev1@company.com, Dev 1, Backend&#10;dev2@company.com, Dev 2, DevOps"></textarea>
+              <button type="button" class="btn btn-outline btn-sm" id="bulkAddBtn">Add All Emails</button>
+            </div>
+          </div>
+
+          <!-- Team List & Export -->
+          <div class="card">
+            <div class="card-header-row">
+              <div>
+                <h3 class="card-title">Registered Emails (<span id="recipientCount">0</span>)</h3>
+                <p class="card-sub"><span id="activeRecipientCount">0</span> active will receive instant notifications.</p>
+              </div>
+              <div class="export-actions">
+                <button class="btn btn-sm btn-primary hidden" id="saveToGitHubBtn">Save to GitHub</button>
+                <button class="btn btn-sm btn-outline" id="copyJsonBtn">Copy JSON</button>
+                <button class="btn btn-sm btn-outline" id="downloadJsonBtn">Download JSON</button>
+                <a class="btn btn-sm btn-ghost" id="editOnGitHubLink" target="_blank" rel="noopener noreferrer">Edit on GitHub &rarr;</a>
+              </div>
+            </div>
+
+            <div class="form-group reply-to-row">
+              <label for="orgNameInput">Organization Name</label>
+              <input type="text" id="orgNameInput" class="text-input" placeholder="Your Company Security Team" />
+            </div>
+
+            <div class="recipient-list" id="recipientList"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 4: SOURCES & HEALTH ==================== -->
+      <section class="tab-panel" id="panel-sources">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Monitored Sources &amp; Feed Health</h2>
+            <p class="section-sub">Your 4 requested sites combined with official CISA KEV, NVD API 2.0 &amp; real-time RSS feeds for zero blind spots.</p>
+          </div>
+          <div class="meta-chip" id="scanDurationChip">Duration: —</div>
+        </div>
+
+        <div class="sources-grid" id="sourcesGrid"></div>
+      </section>
+
+      <!-- ==================== TAB 5: SETUP GUIDE ==================== -->
+      <section class="tab-panel" id="panel-setup">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title">Production Setup &amp; Netlify Deployment Guide</h2>
+            <p class="section-sub">Complete checklist to connect <code>lovesh-nagar/techupdates</code>, Netlify subdomain, and instant office email alerts.</p>
+          </div>
+        </div>
+
+        <div class="guide-grid">
+          <div class="card guide-card">
+            <div class="step-num">1</div>
+            <h3>Connect GitHub &amp; Netlify</h3>
+            <ol class="guide-list">
+              <li>Push this project code to <code>https://github.com/lovesh-nagar/techupdates.git</code> on branch <code>main</code>.</li>
+              <li>Log in to <strong>Netlify</strong> → <em>Add new site</em> → <em>Import from Git</em> → pick <code>lovesh-nagar/techupdates</code>.</li>
+              <li>Publish directory is auto-set to <code>public</code> via <code>netlify.toml</code> (zero build command needed!).</li>
+              <li>Under <em>Site configuration → Domain management</em>, set your site name to <strong>techupdates</strong> (<code>techupdates.netlify.app</code>) or connect your company subdomain like <code>techupdates.yourcompany.com</code>.</li>
+            </ol>
+          </div>
+
+          <div class="card guide-card">
+            <div class="step-num">2</div>
+            <h3>Configure Office Email Provider</h3>
+            <p class="muted">Go to GitHub Repo → <em>Settings → Secrets and variables → Actions</em> and add <strong>ANY ONE</strong> option:</p>
+            <div class="code-box">
+              <strong>Option A — Resend (Recommended, 3,000 free/mo)</strong><br />
+              <code>RESEND_API_KEY</code> = re_xxxxxxxx<br />
+              <code>EMAIL_FROM</code> = TechUpdates &lt;alerts@yourdomain.com&gt;
+            </div>
+            <div class="code-box">
+              <strong>Option B — Brevo (300 free/day, ~9,000/mo)</strong><br />
+              <code>BREVO_API_KEY</code> = xkeysib-xxxxxxxx<br />
+              <code>EMAIL_FROM</code> = TechUpdates &lt;alerts@yourdomain.com&gt;
+            </div>
+            <div class="code-box">
+              <strong>Option C — Office 365 / Gmail / Company SMTP</strong><br />
+              <code>SMTP_HOST</code> = smtp.gmail.com (or smtp.office365.com)<br />
+              <code>SMTP_PORT</code> = 587<br />
+              <code>SMTP_USER</code> = alerts@yourcompany.com<br />
+              <code>SMTP_PASS</code> = &lt;App Password&gt;<br />
+              <code>SMTP_FROM</code> = TechUpdates &lt;alerts@yourcompany.com&gt;
+            </div>
+          </div>
+
+          <div class="card guide-card">
+            <div class="step-num">3</div>
+            <h3>Add Team Office Emails</h3>
+            <ol class="guide-list">
+              <li>Open the <strong>Team Emails</strong> tab in this dashboard, add all colleagues, and click <strong>Download JSON</strong> (or <strong>Copy JSON</strong>).</li>
+              <li>Paste/upload it into <code>config/recipients.json</code> on GitHub and commit.</li>
+              <li><em>Optional (One-click editing inside dashboard):</em> Add <code>ADMIN_PASSWORD</code> and <code>GITHUB_TOKEN</code> (fine-grained token with Contents &amp; Actions write) in Netlify Environment Variables.</li>
+            </ol>
+          </div>
+
+          <div class="card guide-card">
+            <div class="step-num">4</div>
+            <h3>Run First Scan &amp; Verify Inbox</h3>
+            <ol class="guide-list">
+              <li>In GitHub → <em>Actions</em> tab → <em>Monitor Vulnerabilities &amp; Tech Updates</em> → click <strong>Run workflow</strong>.</li>
+              <li>First run with mode <code>scan</code> builds the baseline feed on the <code>data</code> branch (no spam blast!).</li>
+              <li>Run once more with mode <code>test_email</code> to confirm every active office inbox receives the HTML alert.</li>
+              <li>After that, GitHub Actions scans automatically every <strong>15 minutes</strong> and alerts your team immediately when a new vulnerability drops!</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>TechUpdates Sentinel &bull; Powered by GitHub Actions + Netlify</span>
+        <span id="footerScanMeta">Auto-refresh every 5 minutes</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Alert Detail Modal -->
+  <div class="modal-backdrop hidden" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-badges" id="modalBadges"></div>
+        <button class="btn btn-ghost btn-icon" id="closeModalBtn" aria-label="Close modal">✕</button>
+      </div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+      <div class="modal-action-box hidden" id="modalActionBox"></div>
+      <div class="modal-meta-section" id="modalCves"></div>
+      <div class="modal-meta-section" id="modalVendors"></div>
+      <div class="modal-meta-section" id="modalSources"></div>
+      <div class="modal-meta-section" id="modalReasons"></div>
+      <div class="modal-footer">
+        <span class="muted" id="modalTimestamp"></span>
+        <a class="btn btn-primary" id="modalSourceLink" href="#" target="_blank" rel="noopener noreferrer">Open Official Advisory &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="./config.js"></script>
+  <script src="./sample-data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
