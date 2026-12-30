@@ -1,1038 +1,36 @@
 {
-  "generated_at": "2026-12-30T05:11:58Z",
-  "scan_count": 5,
+  "generated_at": "2026-12-30T12:53:01Z",
+  "scan_count": 6,
   "summary": {
-    "total": 336,
-    "vulnerabilities": 275,
-    "news": 61,
+    "total": 384,
+    "vulnerabilities": 312,
+    "news": 72,
     "critical": 98,
-    "high": 100,
-    "medium": 88,
-    "low": 50,
+    "high": 114,
+    "medium": 114,
+    "low": 58,
     "kev_count": 30,
     "zero_day_count": 27,
-    "cve_count": 279
+    "cve_count": 314
   },
   "items": [
     {
-      "id": "b4a47073b45a46f0",
-      "title": "NEWSZero-dayBleeping Computerabout 9 hours agoPaperCut patches seven flaws exploited in zero-day attacksPaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them…",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: zero-day",
-        "Keyword: security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": true,
-      "vendors": [
-        "AWS"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T23:52:04Z"
-    },
-    {
-      "id": "2faf68a6a3ca6b74",
-      "title": "NEWSHackreadabout 12 hours agoThe Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats)On November 5, 2026, OpenSSH released a fix for the authentication bypass vulnerability known as SSHole, which affects…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://hackread.com/best-cloud-container-runtime-protection-threats",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://hackread.com/best-cloud-container-runtime-protection-threats"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: authentication bypass",
-        "Keyword: bypass",
-        "Keyword: vulnerability"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "OpenSSH"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "b58a4491fed078c4",
-      "title": "SENEWSSecurityWeekabout 16 hours agoRed Hat Investigating Ansible Galaxy HackA zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in…",
-      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: zero-day",
-        "Keyword: flaw"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": true,
-      "vendors": [
-        "Red Hat",
-        "GitHub"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "9b064897a592f374",
-      "title": "NEWSThe Hacker Newsabout 17 hours agoLaravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP CodeLivewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, c…",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
-      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: critical flaw",
-        "Keyword: flaw"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "PHP",
-        "GitHub"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "d64f7e627609de26",
-      "title": "NEWSThe Hacker Newsabout 17 hours agoCISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software FlawsThe U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable…",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: active exploitation",
-        "Keyword: flaw"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "SonicWall",
-        "AWS"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "86ba7773bf378adf",
-      "title": "SENEWSZero-daySecurityWeekabout 19 hours agoHaloPSA Zero-Day Halo2Shell Exploited One Day After DisclosureHalo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2She…",
-      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: zero-day"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": true,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "a66e8dd70f2abcf3",
-      "title": "NEWSWired Securityabout 19 hours agoThe Worst Hacks of 2026Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.wired.com/story/the-worst-hacks-of-2026"
-        }
-      ],
-      "category": "news",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: under attack"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "ff2e8fa86f463bbf",
-      "title": "NEWSExploitedBleeping Computerabout 20 hours agoCISA confirms SonicWall auth bypass now exploited in attacksThe US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypa…",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: auth bypass",
-        "Keyword: bypass"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "SonicWall"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "c0d5f52de272a5e1",
-      "title": "SENEWSZero-daySecurityWeekabout 21 hours agoPaperCut Rolls Out Patches for Exploited Zero-DaysPaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut…",
-      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: zero-day",
-        "Keyword: code execution",
-        "Keyword: flaw"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": true,
-      "vendors": [
-        "AWS"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "809908d1d23c763b",
-      "title": "NEWSThe Hacker Newsabout 13 hours agoQEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't EnoughCustomers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severi…",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
-      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: rce",
-        "Keyword: flaw"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "f95b8dd6864f1dbc",
-      "title": "SENEWSSecurityWeekabout 21 hours agoIndustrial Automation Giant Phoenix Contact Hit by CyberattackThe German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack…",
-      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: ransomware"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "c31ad91e91a56981",
-      "title": "NEWSThe Hacker Newsabout 13 hours agoGoogle Confirms Hackers Stole Gemini 4 AI Model Code in Christmas CyberattackGoogle on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environ…",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
-      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-        }
-      ],
-      "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
-        "Keyword: flaw"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "a7ea5bb5bdc4ed5d",
-      "title": "NEWSCyberScoopabout 18 hours agoIn 2027, the hardest part of remediation will be the fix itselfAI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI mode…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed"
-        }
-      ],
-      "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
-        "Keyword: flaw"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "AWS"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T11:26:20Z"
-    },
-    {
-      "id": "1d438baa8513d6f0",
-      "title": "SENEWSSecurityWeekabout 18 hours agoCitrix Cloud Service Hacked via Known Apache VulnerabilityAn attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix C…",
-      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability"
-        }
-      ],
-      "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
-        "Keyword: vulnerability"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Citrix",
-        "Apache"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T11:04:32Z"
-    },
-    {
-      "id": "fcefd9a3dd7ae26d",
-      "title": "NEWSThe Hacker Newsabout 3 hours agoApache Software Foundation Breached via Public Syncope Demo, Exposing Backups and CredentialsAn intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there,…",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
-      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Apache"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-30T05:12:00Z"
-    },
-    {
-      "id": "a6403cf264777842",
-      "title": "NEWSKrebs on Securityabout 6 hours agoHappy 17th Birthday to KrebsOnSecurity.comKrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaseles…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-30T05:12:00Z"
-    },
-    {
-      "id": "ca562bb92b6c2649",
-      "title": "SENEWSSecurityWeekabout 11 hours agoGoogle Working to Identify Hacker Who Stole Gemini AI CodeA hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Wo…",
-      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "GCP"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "62efa142848e7b26",
-      "title": "NEWSCyberScoopabout 12 hours agoHackers made off with Google’s AI code, company says in SEC disclosureAttackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said. The post Hackers made o…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "62bafa9a8f613849",
-      "title": "NEWSCyberScoopabout 12 hours agoFollowing outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devicesAs cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s de…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "3e397fcd70b21968",
-      "title": "NEWSBleeping Computerabout 13 hours agoWyoming declares state of emergency after flood of cyberattacksThe State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected go…",
-      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "de87d45eda48046e",
-      "title": "NEWSThe Hacker Newsabout 13 hours agoAnthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS CodeAnthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it p…",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
-      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "iOS",
-        "Android"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "a80c3ebced9716de",
-      "title": "NEWSCyberScoopabout 14 hours agoHackers breached Citrix’s cloud service for managing work devicesThe company says customers should assume their stored credentials, keys, and certificates are compromised, and replace them. The p…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Citrix"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "b90e212675a7f965",
-      "title": "NEWSBleeping Computerabout 14 hours agoGoogle confirms hackers stole Gemini 4 AI model code in breachGoogle has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of…",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "9aa0689f1940411d",
-      "title": "NEWSBleeping Computerabout 14 hours agoHidden Claude Code data collector used on less than 10% of usersAnthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected durin…",
-      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "c2eccaa63c3a4017",
-      "title": "SENEWSSecurityWeekabout 16 hours agoCISO Conversations: James Blake, CISO of CISOsJames Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of…",
-      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "9abb751a765b704a",
-      "title": "NEWSBleeping Computerabout 17 hours agoRed Hat takes Ansible Galaxy offline following security breachRed Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava re…",
-      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Red Hat"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "be18a232f8b69f2f",
-      "title": "NEWSThe Hacker Newsabout 17 hours agoA Defensive Framework to Mitigate Agentic AttacksThe intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks gi…",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
-      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
-    },
-    {
-      "id": "010c955254f23d3f",
-      "title": "NEWSBleeping Computerabout 18 hours agoMicrosoft Defender fails to block malicious sites on iPhonesMicrosoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Def…",
-      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Microsoft",
-        "iOS",
-        "Teams"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T05:12:00Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "9a277e787e171c8d",
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Cod...",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "id": "08226f8f9e109994",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user sessions and enabling theft of administrator session credentials.",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
       "sources": [
         {
           "id": "attackfeed-cve",
           "name": "AttackFeed CVE Tracker",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
         },
         {
-          "id": "attackfeed-cve",
-          "name": "AttackFeed CVE Tracker",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Cybersecurity Advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-        },
-        {
-          "id": "cisa-advisories",
-          "name": "CISA Cybersecurity Advisories",
-          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
         },
         {
           "id": "cisa-kev",
@@ -1040,43 +38,35 @@
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
         },
         {
-          "id": "cisa-kev",
-          "name": "CISA KEV (Actively Exploited)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
         }
       ],
       "category": "vulnerability",
       "severity": "CRITICAL",
       "severity_weight": 4,
       "severity_reasons": [
-        "Keyword: known exploited",
+        "Keyword: actively exploited",
         "CVE referenced",
-        "Keyword: cve-"
+        "Keyword: flaw"
       ],
       "cves": [
-        "CVE-2020-15175",
-        "CVE-2026-125615",
-        "CVE-2026-144980",
-        "CVE-2026-149358",
-        "CVE-2026-156441",
-        "CVE-2026-156442",
-        "CVE-2026-161211",
-        "CVE-2026-52728"
+        "CVE-2020-15175"
       ],
-      "cvss": null,
+      "cvss": 7.4,
       "is_kev": true,
       "is_zero_day": false,
       "vendors": [
+        "AWS",
         "GLPI Project / Teclib",
         "GLPI",
-        "PHP",
-        "Six Apart",
-        "Movable Type"
+        "PHP"
       ],
       "due_date": "2027-01-01",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
     },
     {
       "id": "253932536ab08d33",
@@ -1134,7 +124,7 @@
       ],
       "due_date": "2026-12-31",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1176,7 +166,79 @@
       ],
       "due_date": "2026-12-26",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "c231f62fa3408ae2",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Cod...",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source_id": "attackfeed-cve",
+      "source_name": "AttackFeed CVE Tracker",
+      "sources": [
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Cybersecurity Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "id": "cisa-advisories",
+          "name": "CISA Cybersecurity Advisories",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "id": "cisa-kev",
+          "name": "CISA KEV (Actively Exploited)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+        },
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "id": "cisa-kev",
+          "name": "CISA KEV (Actively Exploited)",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: known exploited",
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2020-15175",
+        "CVE-2026-125615",
+        "CVE-2026-144980",
+        "CVE-2026-149358",
+        "CVE-2026-156441",
+        "CVE-2026-156442",
+        "CVE-2026-161211",
+        "CVE-2026-52728"
+      ],
+      "cvss": null,
+      "is_kev": true,
+      "is_zero_day": false,
+      "vendors": [
+        "Six Apart",
+        "Movable Type",
+        "GLPI Project / Teclib",
+        "GLPI",
+        "PHP"
+      ],
+      "due_date": "2026-12-26",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1234,7 +296,7 @@
       ],
       "due_date": "2026-12-25",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1277,7 +339,7 @@
       ],
       "due_date": "2026-12-25",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1321,7 +383,7 @@
       ],
       "due_date": "2026-12-21",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1385,7 +447,7 @@
       ],
       "due_date": "2026-12-21",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1427,7 +489,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1470,7 +532,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1515,7 +577,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1558,7 +620,7 @@
       ],
       "due_date": "2026-12-31",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:26:20Z"
     },
     {
@@ -1600,7 +662,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1637,7 +699,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1675,13 +737,13 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "1d1c9d2bb7dbffcd",
       "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-      "summary": "CVE-2026-131524 10.0 CRITICAL 3 articles 12 days ago NVD · Coverage",
+      "summary": "CVE-2026-131524 10.0 CRITICAL 3 articles 13 days ago NVD · Coverage",
       "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -1711,7 +773,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1746,7 +808,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1781,7 +843,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1819,7 +881,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1854,7 +916,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1889,7 +951,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1927,7 +989,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1965,7 +1027,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -2000,8 +1062,119 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "b4a47073b45a46f0",
+      "title": "NEWSZero-dayBleeping Computerabout 16 hours agoPaperCut patches seven flaws exploited in zero-day attacksPaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them…",
+      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: zero-day",
+        "Keyword: security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": true,
+      "vendors": [
+        "AWS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T23:52:04Z"
+    },
+    {
+      "id": "2faf68a6a3ca6b74",
+      "title": "NEWSHackreadabout 20 hours agoThe Best Cloud Container Runtime Protection Tools (and How Each Responds to Threats)On November 5, 2026, OpenSSH released a fix for the authentication bypass vulnerability known as SSHole, which affects…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://hackread.com/best-cloud-container-runtime-protection-threats",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://hackread.com/best-cloud-container-runtime-protection-threats"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: authentication bypass",
+        "Keyword: bypass",
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "OpenSSH"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "b58a4491fed078c4",
+      "title": "SENEWSSecurityWeekabout 24 hours agoRed Hat Investigating Ansible Galaxy HackA zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in…",
+      "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: zero-day",
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": true,
+      "vendors": [
+        "Red Hat",
+        "GitHub"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
     },
     {
       "id": "de7af41a0586752a",
@@ -2017,13 +1190,13 @@
           "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
         },
         {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
+          "id": "thehackernews",
+          "name": "The Hacker News",
           "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
         },
         {
-          "id": "thehackernews",
-          "name": "The Hacker News",
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
           "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
         }
       ],
@@ -2046,7 +1219,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T18:19:02Z"
     },
     {
@@ -2088,7 +1261,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -2124,7 +1297,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -2160,13 +1333,193 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "5e6124fca3158a37",
+      "title": "SENEWSData breachSecurityWeekabout 4 hours agoOscar Health Data Breaches Impact 8.1 Million PeopleContact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar…",
+      "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people"
+        }
+      ],
+      "category": "news",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: data breach"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "0a02926d14723ee2",
+      "title": "SENEWSExploitedSecurityWeekabout 5 hours agoCritical ByteDance AI Agent Vulnerability Exploited in AttacksThe max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agen…",
+      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: rce",
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "dfe1a84a66537888",
+      "title": "NEWSBleeping Computerabout 5 hours agoNew BunkerBuster Linux kernel flaw lets attackers bypass firewallsA 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and…",
+      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls"
+        }
+      ],
+      "category": "news",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: bypass",
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Linux"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "9563a1f9067f5582",
+      "title": "SENEWSData breachSecurityWeekabout 6 hours agoezTaxReturn Data Breach Impacts 2.6 Million PeopleezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impa…",
+      "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people"
+        }
+      ],
+      "category": "news",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: data breach"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "809908d1d23c763b",
+      "title": "NEWSThe Hacker Newsabout 21 hours agoQEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't EnoughCustomers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severi…",
+      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: rce",
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
     },
     {
       "id": "e3b5596629a0de08",
       "title": "Telegram for iOS 13.5/13.5.1: MP4 reachability and stock-client impact of FFmpeg CVE-2026-131060",
-      "summary": "CVE-2026-131060 8.8 HIGH 1 article about 8 hours ago NVD · Coverage",
+      "summary": "CVE-2026-131060 8.8 HIGH 1 article about 15 hours ago NVD · Coverage",
       "url": "https://seclists.org/fulldisclosure/2026/Dec/90",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -2195,7 +1548,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T23:52:04Z"
     },
     {
@@ -2233,7 +1586,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -2268,7 +1621,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -2303,8 +1656,2010 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2026-12-30T05:11:59Z",
+      "published_at": "2026-12-30T12:53:02Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "c31ad91e91a56981",
+      "title": "NEWSThe Hacker Newsabout 21 hours agoGoogle Confirms Hackers Stole Gemini 4 AI Model Code in Christmas CyberattackGoogle on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environ…",
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "ffd98c4b9480cf0b",
+      "title": "NEWSThe Hacker Newsabout 1 hour agoNew macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser SessionsCybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome upd…",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "macOS",
+        "Chrome"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "ab24f5a8142f85d4",
+      "title": "NEWSCyberScoopabout 2 hours agoHow AI can help federal cyber defenders outpace adversariesFederal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrus…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Teams"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "53c01cd0dc2baef2",
+      "title": "NEWSWired Securityabout 2 hours agoAI Agents Are Destroying Online Privacy in Entirely New WaysIf you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "a7e002f79ba978be",
+      "title": "NEWSSecurity Magazineabout 3 hours agoEastern Michigan University Hosts Student-Led HackathonLast month, Eastern Michigan University's hosted its first student-led flagship hackathon, Hack The Nest.",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://www.securitymagazine.com/articles/102756-eastern-michigan-university-hosts-student-led-hackathon",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securitymagazine.com/articles/102756-eastern-michigan-university-hosts-student-led-hackathon"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "44dbb4e37b0a46d8",
+      "title": "NEWSSecurity Magazineabout 3 hours agoIT Teams Ship Code Faster Than Security Can ManageA joint report by ActiveState and the Linux Foundation analyzed how artificial intelligence (AI) is impacting cybersecurity in 202…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://www.securitymagazine.com/articles/102755-it-teams-ship-code-faster-than-security-can-manage",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securitymagazine.com/articles/102755-it-teams-ship-code-faster-than-security-can-manage"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Linux",
+        "Teams"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "17ad2f1bdbf6c18a",
+      "title": "NEWSBleeping Computerabout 4 hours agoCoinbase says Christmas Day hack didn't affect customer fundsCoinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day…",
+      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Exchange"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "8aff1c05ac3c7598",
+      "title": "SENEWSSecurityWeekabout 4 hours agoWyoming Becomes Fourth State to Declare Cyber Emergency in DecemberFour December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The…",
+      "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "66b76588d56088e3",
+      "title": "NEWSThe Hacker Newsabout 5 hours agoThousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand LogosAn active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a…",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T12:53:02Z"
+    },
+    {
+      "id": "fcefd9a3dd7ae26d",
+      "title": "NEWSThe Hacker Newsabout 10 hours agoApache Software Foundation Breached via Public Syncope Demo, Exposing Backups and CredentialsAn intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there,…",
+      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Apache"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T05:12:00Z"
+    },
+    {
+      "id": "a6403cf264777842",
+      "title": "NEWSKrebs on Securityabout 14 hours agoHappy 17th Birthday to KrebsOnSecurity.comKrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaseles…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-30T05:12:00Z"
+    },
+    {
+      "id": "ca562bb92b6c2649",
+      "title": "SENEWSSecurityWeekabout 19 hours agoGoogle Working to Identify Hacker Who Stole Gemini AI CodeA hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Wo…",
+      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "GCP"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "62efa142848e7b26",
+      "title": "NEWSCyberScoopabout 19 hours agoHackers made off with Google’s AI code, company says in SEC disclosureAttackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said. The post Hackers made o…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "62bafa9a8f613849",
+      "title": "NEWSCyberScoopabout 19 hours agoFollowing outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devicesAs cyber and privacy experts questioned the breadth of information being collected on users, Anthropic apologized and said it’s de…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "3e397fcd70b21968",
+      "title": "NEWSBleeping Computerabout 20 hours agoWyoming declares state of emergency after flood of cyberattacksThe State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected go…",
+      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "de87d45eda48046e",
+      "title": "NEWSThe Hacker Newsabout 21 hours agoAnthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS CodeAnthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it p…",
+      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+      "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "iOS",
+        "Android"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "a80c3ebced9716de",
+      "title": "NEWSCyberScoopabout 21 hours agoHackers breached Citrix’s cloud service for managing work devicesThe company says customers should assume their stored credentials, keys, and certificates are compromised, and replace them. The p…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Citrix"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "b90e212675a7f965",
+      "title": "NEWSBleeping Computerabout 22 hours agoGoogle confirms hackers stole Gemini 4 AI model code in breachGoogle has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of…",
+      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "9aa0689f1940411d",
+      "title": "NEWSBleeping Computerabout 22 hours agoHidden Claude Code data collector used on less than 10% of usersAnthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected durin…",
+      "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "c2eccaa63c3a4017",
+      "title": "SENEWSSecurityWeekabout 24 hours agoCISO Conversations: James Blake, CISO of CISOsJames Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of…",
+      "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:53:02Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "1ce9c63233bb0eba",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "sources": [
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: privilege escalation",
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Linux"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T12:51:52Z",
+      "first_seen_at": "2026-12-30T12:53:04Z"
+    },
+    {
+      "id": "a66e8dd70f2abcf3",
+      "title": "NEWSWired Securityabout 19 hours agoThe Worst Hacks of 2026Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.wired.com/story/the-worst-hacks-of-2026"
+        }
+      ],
+      "category": "news",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: under attack"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T05:12:00Z",
+      "first_seen_at": "2026-12-29T11:04:30Z"
+    },
+    {
+      "id": "f95b8dd6864f1dbc",
+      "title": "SENEWSSecurityWeekabout 21 hours agoIndustrial Automation Giant Phoenix Contact Hit by CyberattackThe German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack…",
+      "summary": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack"
+        }
+      ],
+      "category": "news",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: ransomware"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T05:12:00Z",
+      "first_seen_at": "2026-12-29T11:04:30Z"
+    },
+    {
+      "id": "a7ea5bb5bdc4ed5d",
+      "title": "NEWSCyberScoopabout 18 hours agoIn 2027, the hardest part of remediation will be the fix itselfAI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI mode…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "AWS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T05:12:00Z",
+      "first_seen_at": "2026-12-29T11:26:20Z"
+    },
+    {
+      "id": "e4d8cc05b928b7d6",
+      "title": "CVE-2026-162317 — The OneAPI has an Inadequate Encryption Strength vulnerability",
+      "summary": "The OneAPI has an Inadequate Encryption Strength vulnerability. Unauthenticated remote attackers can capture the network traffic, recover the encryption key in a short time, decrypt the communication, and obtain user credentials.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162317",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162317"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.2",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-162317"
+      ],
+      "cvss": 8.2,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T02:20:55Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "744da2409918f571",
+      "title": "CVE-2026-152110 — Foxit PDF Editor for Android contains a path traversal vulnerability in document handling that can allow a malicious app",
+      "summary": "Foxit PDF Editor for Android contains a path traversal vulnerability in document handling that can allow a malicious application on the same device to write attacker-controlled data to unintended files within the app’s storage. Successful exploitation may overwrite or delete application data, compromising data integrity and potentially disrupting the app.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152110",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152110"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: MEDIUM",
+        "CVSS 6.8",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-152110"
+      ],
+      "cvss": 6.8,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Android"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T02:20:53Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "02e1a578198e6db1",
+      "title": "CVE-2026-149301 — Foxit PDF Editor for iOS does not adequately obtain user consent for data submissions initiated by PDF JavaScript",
+      "summary": "Foxit PDF Editor for iOS does not adequately obtain user consent for data submissions initiated by PDF JavaScript. A specially crafted PDF can cause the application to transmit the PDF’s contents, including user-entered form data, to an external server without a consent prompt, potentially exposing sensitive information.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149301",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149301"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Source rating: MEDIUM",
+        "CVSS 6.5",
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-149301"
+      ],
+      "cvss": 6.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "iOS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T02:20:53Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "6e3675d54fb40809",
+      "title": "CVE-2026-162311 — python-hdwallet 3",
+      "summary": "python-hdwallet 3.6.0 before 3.9.2 contains an incorrect calculation vulnerability in AlgorandHD.drive() where non-hardened derivation never derives the child private key. Wallets using non-hardened indexes, including the default Algorand BIP44 path, display addresses whose funds the exported private_key() and xprivate_key() values cannot control.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162311",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162311"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Source rating: MEDIUM",
+        "CVSS 6.8",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-162311"
+      ],
+      "cvss": 6.8,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Python"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:16Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "c53c752280857e65",
+      "title": "CVE-2026-16483 — Mojo::UserAgent versions before 9",
+      "summary": "Mojo::UserAgent versions before 9.55 for Perl do not apply max_response_size to decompressed content, allowing memory exhaustion via compressed responses. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The user agent asks for gzip compression and decompresses responses by default. The size limit is compared only with the number of bytes received, and the decompressed output has no limit. A server can exhaust the memory of a client with a small response th...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16483",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-16483"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-16483"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:16Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "803f00987e1991ea",
+      "title": "CVE-2026-162305 — SQLite through 3",
+      "summary": "SQLite through 3.55.0 built with the R-Tree extension contains an out-of-bounds read vulnerability in rtreeUpdate() that allows attackers to read past the xUpdate argument array by hiding auxiliary columns. Attackers can use comments and newlines in CREATE VIRTUAL TABLE rtree statements or supply crafted databases to pass attacker-influenced pointers to sqlite3_bind_value(), crashing the process or reading unrelated memory.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162305",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162305"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: MEDIUM",
+        "CVSS 6.9",
+        "Keyword: sqli",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-162305"
+      ],
+      "cvss": 6.9,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:15Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "585b51400b3eb8b0",
+      "title": "CVE-2026-162307 — SQLite through 3",
+      "summary": "SQLite through 3.55.0 built with FTS3 or FTS4 contains a heap-based buffer overflow vulnerability in fts3TruncateNode() that allows attackers to write past an allocation during incremental merges. Attackers can supply a crafted database whose FTS4 segment directory returns a truncated root node, triggering an out-of-bounds write during a merge that corrupts heap memory or crashes the process.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162307",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162307"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: MEDIUM",
+        "CVSS 6.9",
+        "Keyword: sqli",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-162307"
+      ],
+      "cvss": 6.9,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:15Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "558efb7fe7e41eaf",
+      "title": "CVE-2026-162309 — Memtly",
+      "summary": "Memtly.Community before 1.0.7.8 contains an authorization bypass vulnerability in the UploadFileChunk and UploadCompleted actions of GalleryController that lets unauthenticated attackers skip secret key checks. Attackers can supply an unprotected gallery id as CollectionId and a protected gallery id as GalleryId to upload media into secret-key-protected galleries.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162309",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162309"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: MEDIUM",
+        "CVSS 6.9",
+        "Keyword: bypass",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-162309"
+      ],
+      "cvss": 6.9,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:15Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "25ed6e211efb3cbb",
+      "title": "CVE-2026-162303 — Yunion Cloudpods through 4",
+      "summary": "Yunion Cloudpods through 4.1.0-rc.4 contains an external control of file name vulnerability that allows authenticated project users to read arbitrary host files by importing crafted qcow2 disk backups. Attackers can import a qcow2 backup naming a host path as its backing file, recover it via doRestoreQCOW2Disk without CheckNoBackingFile, and attach the disk to read host file contents.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162303",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162303"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 7.1",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-162303"
+      ],
+      "cvss": 7.1,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:14Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "5ada13e17828f824",
+      "title": "CVE-2026-162301 — TubeHaus server before 3",
+      "summary": "TubeHaus server before 3.1.0 contains an incorrect authorization vulnerability in public_blocked() that allows unauthenticated attackers to reach protected handlers on public-mode instances by avoiding the /api/p/yt/ substring. Attackers can request suffix-routed paths like /yt/dl or /yt/saved, or paths under /api/p/auth/, to read, overwrite or delete library data and start server-side downloads.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162301",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-162301"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Source rating: MEDIUM",
+        "CVSS 6.9",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-162301"
+      ],
+      "cvss": 6.9,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:14Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "cfb25314da998878",
+      "title": "CVE-2026-160439 — Mojo::JSON versions before 9",
+      "summary": "Mojo::JSON versions before 9.56 for Perl allow memory exhaustion via long strings in the pure-Perl decoder. Mojo::JSON is a JSON encoder and decoder. The decoder matches a string with a pattern that repeats a group, and the regular expression engine keeps state for every repetition. Decoding a 4 MB string takes about 1.5 GB of memory. The pure-Perl decoder is used when Cpanel::JSON::XS is not installed or `MOJO_NO_JSON_XS=1` is set. An attacker who supplies JSON to an appl...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160439",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160439"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160439"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:12Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "96824acdf9f1bfe6",
+      "title": "CVE-2026-160440 — Mojo::Server::Daemon versions before 9",
+      "summary": "Mojo::Server::Daemon versions before 9.56 for Perl allow CPU exhaustion via many small WebSocket messages. Mojo::Server::Daemon is a non-blocking HTTP and WebSocket server. Each write to a WebSocket connection adds its own drain callback. When a client sends many small messages at once and the application answers each of them, the callbacks are processed in time quadratic in their number. A remote client can block the event loop of a server for many seconds with a few hund...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160440",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160440"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160440"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:12Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "a4b313d7fa305e24",
+      "title": "CVE-2026-160441 — Mojo::Transaction::WebSocket versions before 9",
+      "summary": "Mojo::Transaction::WebSocket versions before 9.56 for Perl allow CPU exhaustion via many small compressed messages. Mojo::Transaction::WebSocket implements the WebSocket protocol for the Mojolicious server and user agent. server_read processes all frames it has received before it returns. With compression, each message of a few hundred bytes can expand to max_websocket_size, 256 KiB by default, and no other connection is served until all of them have been decompressed. A r...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160441",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160441"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160441"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:12Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "8d4c4cf22bb5c9bc",
+      "title": "CVE-2026-160442 — Mojo::Transaction::WebSocket versions before 9",
+      "summary": "Mojo::Transaction::WebSocket versions before 9.56 for Perl continue to buffer data after a message has exceeded max_websocket_size. Mojo::Transaction::WebSocket implements the WebSocket protocol for the Mojolicious server and user agent. When a message exceeds the limit a close frame is sent, but later frames are still parsed and added to the message. A remote peer that keeps sending continuation frames can use memory beyond the configured limit.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160442",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160442"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160442"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:12Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "e4227a6e7b974116",
+      "title": "CVE-2026-160443 — Mojolicious::Plugin::DefaultHelpers versions from 8",
+      "summary": "Mojolicious::Plugin::DefaultHelpers versions from 8.18 before 9.56 for Perl buffer whole backend responses in memory for HEAD requests in the proxy helpers. Mojolicious::Plugin::DefaultHelpers provides the default helpers of Mojolicious, including proxy->get_p, proxy->post_p and proxy->start_p, which forward a request to a backend server. The helpers copy the data they receive from the backend to the response for the client. The body of a response to a HEAD request is neve...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160443",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160443"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160443"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:12Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "2a3ac3a8de08767f",
+      "title": "CVE-2026-160444 — Mojo::IOLoop::Stream versions before 9",
+      "summary": "Mojo::IOLoop::Stream versions before 9.56 for Perl allow CPU exhaustion via connections that are reset while the stream is paused. Mojo::IOLoop::Stream is the non-blocking I/O stream used by the Mojolicious server and user agent. Write errors are ignored and left for the next read to handle, but a stream paused with stop is not read. With the EV event loop, a paused stream that still has data to send is reported as writable again after each failed write, so the write is re...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160444",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160444"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160444"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:12Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "a4d0a2703bacb73a",
+      "title": "CVE-2026-160431 — Mojo::Message::Request versions before 9",
+      "summary": "Mojo::Message::Request versions before 9.56 for Perl keep the request path percent-encoded, allowing access checks on the path to be bypassed. Mojo::Message::Request represents an HTTP request. The path of the request URL is a string as the client sent it, while the router decodes it before matching. A request for \"/%61dmin\" is dispatched to the route for /admin, but its path does not compare equal to \"/admin\". A remote client can bypass access checks that compare the requ...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160431",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160431"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160431"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:11Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "52c04180c912d4f1",
+      "title": "CVE-2026-160432 — Mojo::Message::Request versions before 9",
+      "summary": "Mojo::Message::Request versions before 9.56 for Perl decode the request path twice under CGI and PSGI, allowing access checks of a web server to be bypassed. Mojo::Message::Request represents an HTTP request. PATH_INFO has already been percent-decoded by the web server, but it is parsed as an encoded path and decoded again. A request for \"/%2561dmin\" arrives as \"/%61dmin\" and is dispatched to the route for /admin. A remote client can bypass a path rule for /admin in the we...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160432",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160432"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160432"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:11Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "188a0bf8de9acd78",
+      "title": "CVE-2026-160430 — Mojo::Content versions before 9",
+      "summary": "Mojo::Content versions before 9.56 for Perl allow CPU exhaustion via chunked bodies with many small chunks. Mojo::Content is the base class for HTTP message content. Removing a chunk header from the buffer takes time proportional to the data that follows it, so parsing takes time quadratic in the size of a body made of many small chunks. A remote client can block the event loop of a server for seconds with a request below the default max_message_size.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160430",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160430"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160430"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:11Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "00b518f183ffc577",
+      "title": "CVE-2026-160433 — Mojo::Message::Request versions from 9",
+      "summary": "Mojo::Message::Request versions from 9.51 before 9.56 for Perl remove the SCRIPT_NAME prefix twice from some request paths under CGI and PSGI. Mojo::Message::Request represents an HTTP request. The prefix is removed from PATH_INFO unless REQUEST_URI starts with SCRIPT_NAME followed by PATH_INFO. A path with additional slashes or dot segments does not pass this comparison. With an application mounted at /app, a request for /app//app/admin is dispatched to the route for /adm...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160433",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160433"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160433"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:11Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "cf91b0999fb31fb2",
+      "title": "CVE-2026-160434 — Mojolicious::Routes::Pattern versions before 9",
+      "summary": "Mojolicious::Routes::Pattern versions before 9.56 for Perl do not escape placeholder values in generated paths. Mojolicious::Routes::Pattern renders the paths that url_for generates from routes. Values are inserted into the path unchanged, including slashes and dot segments. For a route /user/:id, the value \"../admin\" gives the path /user/../admin, which clients resolve to /admin. An attacker who controls a placeholder value can make links and redirects of an application p...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160434",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160434"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160434"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:11Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "6244bcd1cdc87fa2",
+      "title": "CVE-2026-160435 — Mojo::Date versions before 9",
+      "summary": "Mojo::Date versions before 9.56 for Perl accept years with more than four digits, causing later dates to be parsed incorrectly. Mojo::Date parses and generates HTTP dates. parse passes the year to Time::Local, which caches a value for each month and does not distinguish years that are 65536 apart. After a date in the year 67562 has been parsed, dates in the same month of 2026 are 65536 years off until the process is restarted. A remote client can use a header such as If-Mo...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160435",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160435"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160435"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:11Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "3c46b0458e8dfbdf",
+      "title": "CVE-2026-160436 — Mojo::UserAgent versions before 9",
+      "summary": "Mojo::UserAgent versions before 9.56 for Perl reuse connections after incomplete requests and responses with ambiguous framing. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. A connection is kept for later requests even if the response arrived before the request had been sent completely, or if the response had conflicting Content-Length headers or malformed chunks. The two ends can then disagree about where the exchange ended. A server or intermediary tha...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160436",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160436"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160436"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Exchange"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:11Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "3ca7cf0d233c633d",
+      "title": "CVE-2026-160437 — Mojo::UserAgent versions before 9",
+      "summary": "Mojo::UserAgent versions before 9.56 for Perl send cookies to the wrong host for URLs with a null character in the host name. Mojo::UserAgent is a non-blocking HTTP and WebSocket user agent. The host name is not checked for null characters. The cookie jar compares the whole name, while the connection is made to the part before the null character. For \"192.0.2.1%00.example.com\" the cookies for example.com are sent to 192.0.2.1. An attacker who controls a URL or a redirect t...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160437",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160437"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160437"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:11Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "8bc52bd9a09bf40f",
+      "title": "CVE-2026-160438 — Mojo::Content versions from 9",
+      "summary": "Mojo::Content versions from 9.55 before 9.56 for Perl check the size limit of compressed messages only after all received data has been decompressed. Mojo::Content is the base class for HTTP message content. _decompress inflates everything received in one read and keeps the output. The decompressed size is compared with max_message_size afterwards, so one read can produce hundreds of times the limit. A server can use large amounts of memory in a client with a small compres...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160438",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160438"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160438"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:11Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "2a01117f9c328c95",
+      "title": "CVE-2026-160338 — Mojolicious::Command::Author::generate::dockerfile versions from 8",
+      "summary": "Mojolicious::Command::Author::generate::dockerfile versions from 8.65 before 9.56 for Perl generate a Dockerfile that runs the application in development mode. Mojolicious::Command::Author::generate::dockerfile is the command that creates a Dockerfile for a Mojolicious application. The generated Dockerfile starts the prefork server without a mode, and the default is development. In this mode the error page for an exception shows the configuration of the application. A remo...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160338",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160338"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160338"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Docker"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:10Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "c315e79357c3d809",
+      "title": "CVE-2026-160422 — Mojo::Exception versions before 9",
+      "summary": "Mojo::Exception versions before 9.56 for Perl allow CPU exhaustion via long exception messages. Mojo::Exception provides exceptions with context information. inspect searches the message for text of the form \"at FILE line NUMBER\". From every \"at\" the pattern scans the rest of the line, so a message with many incomplete matches takes time quadratic in its length. A remote client can block the event loop of an application for seconds when request data becomes part of an exce...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160422",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160422"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160422"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:10Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "e8a19c5d218fd000",
+      "title": "CVE-2026-160423 — Mojolicious::Types versions before 9",
+      "summary": "Mojolicious::Types versions before 9.56 for Perl allow CPU exhaustion via malformed Accept headers when the header size limit has been raised. Mojolicious::Types manages the MIME types of a Mojolicious application. In the pattern that detect applies to each item of the header, a tab matches both the type name and the optional whitespace after it. An item with a long run of tabs that does not match takes time quadratic in the length of the run. A remote client can block the...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160423",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160423"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160423"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:10Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "e27d8de0613ff2f2",
+      "title": "CVE-2026-160424 — Mojolicious::Routes::Pattern versions before 9",
+      "summary": "Mojolicious::Routes::Pattern versions before 9.56 for Perl allow CPU exhaustion via long paths matched against routes with several placeholders in one segment. Mojolicious::Routes::Pattern compiles the route patterns of a Mojolicious application. A route such as /<year>-<month>-<day> becomes a regular expression with one greedy group for each placeholder. For a path of repeated separators that does not match, every way of dividing it between the groups is tried. A remote c...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160424",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160424"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160424"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:10Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "9f488d69abf36045",
+      "title": "CVE-2026-160425 — Mojolicious::Validator versions before 9",
+      "summary": "Mojolicious::Validator versions before 9.56 for Perl allow CPU exhaustion via whitespace in values passed to the comma_separated filter. Mojolicious::Validator validates request parameters. The filter splits the value with a pattern that begins with optional whitespace. In a long run of whitespace without a comma the match is tried again from every position, in time quadratic in the length of the run. A remote client can block the event loop of an application that uses the...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160425",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160425"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160425"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:10Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "f282cc4eeb7b81f8",
+      "title": "CVE-2026-160426 — Mojo::EventEmitter versions before 9",
+      "summary": "Mojo::EventEmitter versions before 9.56 for Perl allow CPU exhaustion via many one-time subscribers to an event. Mojo::EventEmitter is the event emitter base class of Mojolicious. A subscriber added with once removes itself when it is called, and unsubscribe searches the whole list of subscribers to do so. Emitting an event takes time quadratic in the number of one-time subscribers. A remote WebSocket client that causes an application to send many messages with a drain cal...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160426",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160426"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160426"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:10Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "ed398919fbbb9661",
+      "title": "CVE-2026-160427 — Mojo::UserAgent::CookieJar versions before 9",
+      "summary": "Mojo::UserAgent::CookieJar versions before 9.56 for Perl store an unlimited number of cookies, allowing CPU exhaustion. Mojo::UserAgent::CookieJar is the cookie jar of Mojo::UserAgent. add compares each new cookie with every cookie already stored for the domain, and there is no limit on their number. The time to store cookies is quadratic in their number. A server that sets many cookies over several responses can block a client for seconds.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160427",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160427"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160427"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:10Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "4897d763e381f9e8",
+      "title": "CVE-2026-160428 — Mojo::DOM versions before 9",
+      "summary": "Mojo::DOM versions before 9.56 for Perl allow CPU exhaustion when selecting, traversing or inserting nodes of large documents. Mojo::DOM is an HTML and XML DOM parser with CSS selectors. Matching a relative selector such as \":has(> p)\", stepping through siblings with next or previous, and inserting nodes found in one document into another each take time quadratic in the number of elements. An attacker who supplies HTML to an application that uses one of these operations ca...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160428",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160428"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160428"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:10Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "7f06978843e2919b",
+      "title": "CVE-2026-160429 — Mojo::Path versions before 9",
+      "summary": "Mojo::Path versions before 9.56 for Perl allow CPU exhaustion via paths with many empty segments in canonicalize. Mojo::Path represents the path of a Mojo::URL object. canonicalize removes empty and dot segments from the list one at a time, and each removal can move a large part of the list. The time taken is quadratic in the number of segments. An attacker can block an application that canonicalizes untrusted paths of several hundred kilobytes. Paths within the default he...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160429",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160429"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-160429"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:10Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
+    },
+    {
+      "id": "4b91c86b4ee491fc",
+      "title": "CVE-2025-71507 — Nginx Proxy Manager before 2",
+      "summary": "Nginx Proxy Manager before 2.15.0 contains an information exposure vulnerability that writes DNS provider credentials to logs when setupCertbotPlugins() passes credential-embedding shell commands to utils.exec(). Attackers with read access to container output, log files, or log aggregation systems can extract DNS provider API credentials when debug logging is enabled and modify DNS records of affected domains.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71507",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71507"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Source rating: MEDIUM",
+        "CVSS 6.8",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2025-71507"
+      ],
+      "cvss": 6.8,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Nginx"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-30T01:18:04Z",
+      "first_seen_at": "2026-12-30T12:53:03Z"
     },
     {
       "id": "6f589b24d2543b92",
@@ -3647,6 +5002,83 @@
       "required_action": null,
       "published_at": "2026-12-29T17:19:06Z",
       "first_seen_at": "2026-12-30T05:12:00Z"
+    },
+    {
+      "id": "9b064897a592f374",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming arising from the use of unvalidated external",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source_id": "thehackernews",
+      "source_name": "The Hacker News",
+      "sources": [
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: remote code execution",
+        "Keyword: code execution",
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "GitHub",
+        "PHP"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-29T12:31:15Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "9abb751a765b704a",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "sources": [
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Red Hat"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-29T12:28:42Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
     },
     {
       "id": "58e07d6b1aecc48d",
@@ -5164,6 +6596,80 @@
       "first_seen_at": "2026-12-29T18:19:02Z"
     },
     {
+      "id": "be18a232f8b69f2f",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "source_id": "thehackernews",
+      "source_name": "The Hacker News",
+      "sources": [
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-29T12:15:11Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "d64f7e627609de26",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "source_id": "thehackernews",
+      "source_name": "The Hacker News",
+      "sources": [
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: active exploitation",
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "SonicWall",
+        "AWS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-29T12:03:05Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
       "id": "b5fb43e3f7b4fcd6",
       "title": "NEWSThe Registerabout 15 hours agoStarlink praised for quick patch of RCE vuln in Dishy terminalResearchers gained full control of the device without needing physical access",
       "summary": "Latest update discovered on AttackFeed News.",
@@ -5413,6 +6919,118 @@
       "due_date": null,
       "required_action": null,
       "published_at": "2026-12-29T11:04:30Z",
+      "first_seen_at": "2026-12-29T11:04:30Z"
+    },
+    {
+      "id": "010c955254f23d3f",
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "sources": [
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Microsoft",
+        "iOS",
+        "Teams"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-29T10:56:50Z",
+      "first_seen_at": "2026-12-29T11:04:31Z"
+    },
+    {
+      "id": "1d438baa8513d6f0",
+      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "sources": [
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Citrix",
+        "Apache"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-29T10:50:00Z",
+      "first_seen_at": "2026-12-29T11:04:32Z"
+    },
+    {
+      "id": "86ba7773bf378adf",
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "sources": [
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: zero-day"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": true,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-29T10:25:43Z",
       "first_seen_at": "2026-12-29T11:04:30Z"
     },
     {
@@ -5952,9 +7570,87 @@
       "first_seen_at": "2026-12-29T18:19:02Z"
     },
     {
+      "id": "ff2e8fa86f463bbf",
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "sources": [
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: authentication bypass",
+        "Keyword: bypass",
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "SonicWall"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-29T09:16:32Z",
+      "first_seen_at": "2026-12-29T11:04:30Z"
+    },
+    {
+      "id": "c0d5f52de272a5e1",
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "sources": [
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: zero-day",
+        "Keyword: code execution",
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": true,
+      "vendors": [
+        "AWS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-29T08:42:00Z",
+      "first_seen_at": "2026-12-29T11:04:30Z"
+    },
+    {
       "id": "df6ffb6b034c857d",
       "title": "[Exploited, Unpatched, RCE] Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
+      "summary": "CVE-2026-81735. Reported by 3 source(s): The Hacker News: https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html BleepingComputer: https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/ SecurityWeek: https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
       "url": "https://zerodaybrief.com/story/3558",
       "source_id": "zerodaybrief-latest",
       "source_name": "ZeroDay Brief",
@@ -9105,7 +10801,7 @@
     },
     {
       "id": "b49545ecb5bde28e",
-      "title": "[Widely used] USN-9905-1: Linux kernel (Xilinx) vulnerabilities",
+      "title": "[Widely used] New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
       "summary": "CVE-2, CVE-2019-10639, CVE-2023-20585, CVE-2023-52879, CVE-2024-14040, CVE-2024-35948, CVE-2024-40954, CVE-2024-41008, CVE-2024-42107, CVE-2024-42139, CVE-2024-44951, CVE-2024-46742, CVE-2024-49940, CVE-2024-52560, CVE-2024-53056, CVE-2024-56544, CVE-2024-56552, CVE-2024-56702, CVE-2024-56712, CVE-2024-57809, CVE-2024-57857, CVE-2024-57976, CVE-2024-58012, CVE-2024-58094, CVE-2024-58095, CVE-2025-10263, CVE-2025-21687, CVE-2025-21696, CVE-2025-21985, CVE-2025-22104, CVE-20...",
       "url": "https://zerodaybrief.com/story/3455",
       "source_id": "zerodaybrief-latest",
@@ -9118,11 +10814,12 @@
         }
       ],
       "category": "vulnerability",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
+      "severity": "HIGH",
+      "severity_weight": 3,
       "severity_reasons": [
+        "Keyword: bypass",
         "CVE referenced",
-        "Keyword: cve-"
+        "Keyword: flaw"
       ],
       "cves": [
         "CVE-2019-10639",
@@ -10106,45 +11803,6 @@
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "published_at": "2026-12-23T00:00:00Z",
       "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "c42400269a65447a",
-      "title": "CVE-2026-125615: Six Apart Movable Type — Six Apart Movable Type OS Command Injection Vulnerability",
-      "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-      "source_id": "cisa-kev",
-      "source_name": "CISA KEV (Actively Exploited)",
-      "sources": [
-        {
-          "id": "cisa-kev",
-          "name": "CISA KEV (Actively Exploited)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Actively exploited (CISA KEV)",
-        "Source rating: CRITICAL",
-        "Keyword: command injection",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-125615"
-      ],
-      "cvss": null,
-      "is_kev": true,
-      "is_zero_day": false,
-      "vendors": [
-        "Six Apart",
-        "Movable Type"
-      ],
-      "due_date": "2026-12-26",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-23T00:00:00Z",
-      "first_seen_at": "2026-12-29T23:52:04Z"
     },
     {
       "id": "eafd46639432bf7b",
