@@ -1,10 +1,10 @@
 {
-  "last_scan_at": "2026-12-31T01:03:26Z",
-  "duration_seconds": 5.22,
+  "last_scan_at": "2026-12-31T07:57:40Z",
+  "duration_seconds": 6.59,
   "mode": "live",
-  "new_items_found": 38,
+  "new_items_found": 41,
   "notifications_sent": 5,
-  "batches_sent": 1,
+  "batches_sent": 2,
   "email_provider": "smtp",
   "email_errors": [],
   "sources": [
@@ -16,9 +16,9 @@
       "category": "vulnerability",
       "requested": true,
       "status": "ok",
-      "items_fetched": 31,
-      "latency_ms": 972,
-      "checked_at": "2026-12-31T01:03:26Z",
+      "items_fetched": 29,
+      "latency_ms": 977,
+      "checked_at": "2026-12-31T07:57:40Z",
       "note": "HTTP 200 (Discovered RSS feed)"
     },
     {
@@ -30,8 +30,8 @@
       "requested": true,
       "status": "ok",
       "items_fetched": 35,
-      "latency_ms": 392,
-      "checked_at": "2026-12-31T01:03:27Z",
+      "latency_ms": 718,
+      "checked_at": "2026-12-31T07:57:41Z",
       "note": "HTTP 200 (HTML extractor)"
     },
     {
@@ -43,8 +43,8 @@
       "requested": true,
       "status": "ok",
       "items_fetched": 30,
-      "latency_ms": 233,
-      "checked_at": "2026-12-31T01:03:27Z",
+      "latency_ms": 243,
+      "checked_at": "2026-12-31T07:57:42Z",
       "note": "HTTP 200 (HTML extractor)"
     },
     {
@@ -56,8 +56,8 @@
       "requested": true,
       "status": "ok",
       "items_fetched": 30,
-      "latency_ms": 438,
-      "checked_at": "2026-12-31T01:03:28Z",
+      "latency_ms": 165,
+      "checked_at": "2026-12-31T07:57:42Z",
       "note": "HTTP 200 (Official XML feed)"
     },
     {
@@ -69,8 +69,8 @@
       "requested": false,
       "status": "ok",
       "items_fetched": 25,
-      "latency_ms": 449,
-      "checked_at": "2026-12-31T01:03:28Z",
+      "latency_ms": 128,
+      "checked_at": "2026-12-31T07:57:42Z",
       "note": "HTTP 200 (Official KEV JSON)"
     },
     {
@@ -82,8 +82,8 @@
       "requested": false,
       "status": "ok",
       "items_fetched": 35,
-      "latency_ms": 309,
-      "checked_at": "2026-12-31T01:03:29Z",
+      "latency_ms": 511,
+      "checked_at": "2026-12-31T07:57:42Z",
       "note": "HTTP 200 (NVD API 2.0, last 12h)"
     },
     {
@@ -95,8 +95,8 @@
       "requested": false,
       "status": "ok",
       "items_fetched": 35,
-      "latency_ms": 313,
-      "checked_at": "2026-12-31T01:03:29Z",
+      "latency_ms": 529,
+      "checked_at": "2026-12-31T07:57:43Z",
       "note": "HTTP 200 (RSS/Atom)"
     },
     {
@@ -108,8 +108,8 @@
       "requested": false,
       "status": "ok",
       "items_fetched": 15,
-      "latency_ms": 76,
-      "checked_at": "2026-12-31T01:03:29Z",
+      "latency_ms": 91,
+      "checked_at": "2026-12-31T07:57:43Z",
       "note": "HTTP 200 (RSS/Atom)"
     },
     {
@@ -121,8 +121,8 @@
       "requested": false,
       "status": "ok",
       "items_fetched": 10,
-      "latency_ms": 301,
-      "checked_at": "2026-12-31T01:03:29Z",
+      "latency_ms": 466,
+      "checked_at": "2026-12-31T07:57:43Z",
       "note": "HTTP 200 (RSS/Atom)"
     }
   ]
