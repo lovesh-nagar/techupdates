@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T18:13:22Z",
-  "scan_count": 14,
+  "generated_at": "2027-01-01T23:48:09Z",
+  "scan_count": 15,
   "summary": {
     "total": 600,
     "vulnerabilities": 523,
     "news": 77,
-    "critical": 150,
+    "critical": 151,
     "high": 248,
-    "medium": 146,
+    "medium": 145,
     "low": 56,
-    "kev_count": 23,
+    "kev_count": 21,
     "zero_day_count": 11,
-    "cve_count": 516
+    "cve_count": 519
   },
   "items": [
     {
@@ -65,7 +65,7 @@
       ],
       "due_date": "2027-01-02",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-30T20:05:23Z"
     },
     {
@@ -119,7 +119,7 @@
       ],
       "due_date": "2027-01-01",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-30T12:53:02Z"
     },
     {
@@ -178,7 +178,7 @@
       ],
       "due_date": "2026-12-31",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -220,7 +220,7 @@
       ],
       "due_date": "2026-12-26",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -292,7 +292,7 @@
       ],
       "due_date": "2026-12-26",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -350,7 +350,7 @@
       ],
       "due_date": "2026-12-25",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -393,7 +393,7 @@
       ],
       "due_date": "2026-12-25",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -437,7 +437,7 @@
       ],
       "due_date": "2026-12-21",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -501,7 +501,7 @@
       ],
       "due_date": "2026-12-21",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -543,7 +543,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -586,7 +586,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -631,7 +631,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -674,7 +674,7 @@
       ],
       "due_date": "2026-12-31",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:26:20Z"
     },
     {
@@ -731,7 +731,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -778,7 +778,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-30T20:05:22Z"
     },
     {
@@ -820,7 +820,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-30T20:05:22Z"
     },
     {
@@ -864,7 +864,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -901,7 +901,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -939,7 +939,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -975,7 +975,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1010,7 +1010,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1045,7 +1045,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1083,7 +1083,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1118,7 +1118,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1153,7 +1153,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1191,7 +1191,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1237,7 +1237,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T18:19:02Z"
     },
     {
@@ -1279,7 +1279,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1315,12 +1315,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "11c38d95ae146e62",
-      "title": "NEWSThe Hacker Newsabout 7 hours agoProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei TemplatesProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face momen…",
+      "title": "NEWSThe Hacker Newsabout 12 hours agoProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei TemplatesProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face momen…",
       "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
       "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
       "source_id": "attackfeed-news",
@@ -1351,12 +1351,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2027-01-01T18:13:25Z"
     },
     {
       "id": "466411540763a744",
-      "title": "NEWSRansomwareThe Hacker Newsabout 16 hours agoThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More StoriesSome of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The pe…",
+      "title": "NEWSRansomwareThe Hacker Newsabout 22 hours agoThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More StoriesSome of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The pe…",
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
       "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "source_id": "attackfeed-news",
@@ -1388,7 +1388,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2027-01-01T02:30:01Z"
     },
     {
@@ -1423,7 +1423,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1458,7 +1458,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1494,7 +1494,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1529,13 +1529,13 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T23:52:04Z"
     },
     {
       "id": "a60d341161c6b711",
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-      "summary": "CVE-2026-98432 9.8 CRITICAL 4 articles 14 days ago NVD · Coverage",
+      "summary": "CVE-2026-98432 9.8 CRITICAL 4 articles 15 days ago NVD · Coverage",
       "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -1564,7 +1564,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1599,12 +1599,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "f70d61ed017db5a8",
-      "title": "NEWSThe Hacker Newsabout 7 hours agoAI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability CountOver the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do th…",
+      "title": "NEWSThe Hacker Newsabout 12 hours agoAI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability CountOver the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do th…",
       "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
       "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "source_id": "attackfeed-news",
@@ -1634,12 +1634,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2027-01-01T18:13:25Z"
     },
     {
       "id": "98d3e29258be9eec",
-      "title": "NEWSThe Hacker Newsabout 11 hours agoFoxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App SecretsFoxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console…",
+      "title": "NEWSThe Hacker Newsabout 17 hours agoFoxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App SecretsFoxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console…",
       "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
       "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "source_id": "attackfeed-news",
@@ -1672,7 +1672,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2027-01-01T10:08:04Z"
     },
     {
@@ -1704,7 +1704,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1741,7 +1741,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1771,12 +1771,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
       "id": "dee93094f2aa6a98",
-      "title": "NEWSHackreadabout 1 hour agoNSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority ReplacementUS agencies urge organisations to replace DSA, outdated Diffie-Hellman and vulnerable elliptic curve algorithms ahead of post-quan…",
+      "title": "NEWSHackreadabout 6 hours agoNSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority ReplacementUS agencies urge organisations to replace DSA, outdated Diffie-Hellman and vulnerable elliptic curve algorithms ahead of post-quan…",
       "summary": "Latest update discovered on AttackFeed News.",
       "url": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement",
       "source_id": "attackfeed-news",
@@ -1801,12 +1801,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2027-01-01T18:13:25Z"
     },
     {
       "id": "01e791d9d558750e",
-      "title": "NEWSHackreadabout 4 hours agoGerman Police Hunt Russian Hacker Linked to NoName057(16)German police seek Russian national Olga Evstratova over her alleged role in developing DDoSia attack software for pro-Russian hac…",
+      "title": "NEWSHackreadabout 9 hours agoGerman Police Hunt Russian Hacker Linked to NoName057(16)German police seek Russian national Olga Evstratova over her alleged role in developing DDoSia attack software for pro-Russian hac…",
       "summary": "Latest update discovered on AttackFeed News.",
       "url": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716",
       "source_id": "attackfeed-news",
@@ -1831,12 +1831,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2027-01-01T18:13:25Z"
     },
     {
       "id": "c19813e491e1338a",
-      "title": "NEWSBleeping Computerabout 5 hours agoNew iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookiesA new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in…",
+      "title": "NEWSBleeping Computerabout 10 hours agoNew iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookiesA new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in…",
       "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
       "source_id": "attackfeed-news",
@@ -1868,12 +1868,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2027-01-01T18:13:25Z"
     },
     {
       "id": "2af8dee2903e13a3",
-      "title": "NEWSThe Hacker Newsabout 8 hours agoAnthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 YearsAnthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift…",
+      "title": "NEWSThe Hacker Newsabout 13 hours agoAnthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 YearsAnthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift…",
       "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
       "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "source_id": "attackfeed-news",
@@ -1903,12 +1903,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2027-01-01T18:13:25Z"
     },
     {
       "id": "64e59c38ea92d225",
-      "title": "NEWSThe Hacker Newsabout 11 hours agoZapier Breach Exposes Customer Records and May Have Compromised API Keys and Access TokensBusiness process automation platform Zapier has disclosed a security incident involving customer records and configuration data.…",
+      "title": "NEWSThe Hacker Newsabout 17 hours agoZapier Breach Exposes Customer Records and May Have Compromised API Keys and Access TokensBusiness process automation platform Zapier has disclosed a security incident involving customer records and configuration data.…",
       "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
       "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
       "source_id": "attackfeed-news",
@@ -1938,12 +1938,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2027-01-01T10:08:04Z"
     },
     {
       "id": "6ee9cae2f27ef401",
-      "title": "NEWSBleeping Computerabout 21 hours agoVirginia declares state of emergency over escalating AI cyberattacksVirginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing…",
+      "title": "NEWSBleeping Computer1 day agoVirginia declares state of emergency over escalating AI cyberattacksVirginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing…",
       "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
       "source_id": "attackfeed-news",
@@ -1973,12 +1973,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
       "id": "0cc17b37e7d66662",
-      "title": "NEWSCyberScoopabout 24 hours agoFirst-known exploit chain against Apple’s iOS 27 has some unusual featuresThe hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known expl…",
+      "title": "NEWSCyberScoop1 day agoFirst-known exploit chain against Apple’s iOS 27 has some unusual featuresThe hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known expl…",
       "summary": "Latest update discovered on AttackFeed News.",
       "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify",
       "source_id": "attackfeed-news",
@@ -2006,7 +2006,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
@@ -2039,7 +2039,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
@@ -2071,7 +2071,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
@@ -2106,7 +2106,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
@@ -2136,7 +2136,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -2171,7 +2171,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -2201,7 +2201,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -2239,7 +2239,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -2274,8 +2274,613 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T18:13:25Z",
+      "published_at": "2027-01-01T23:48:10Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "228c50856ca183fb",
+      "title": "CVE-2026-163962 — TrailSnap before 0",
+      "summary": "TrailSnap before 0.23.1 contains an improper restriction of excessive authentication attempts vulnerability in the password reset flow of package/server/app/api/auth.py that allows unauthenticated attackers to guess security answers without limit. Attackers can retrieve a user's security question via POST /auth/check-reset-user and brute force answers via POST /auth/reset-password to reset passwords and take over accounts, including the administrator.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163962",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163962"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.1",
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163962"
+      ],
+      "cvss": 9.1,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:19:19Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "947f659f7b14708f",
+      "title": "CVE-2026-163955 — Sozoro Bridge before 1",
+      "summary": "Sozoro Bridge before 1.162.2 contains a missing authentication vulnerability in GET /api/gallery that allows network peers to retrieve stored gallery entries, including symlinked files. Attackers controlling a repository can add an image-named symlink to the Bridge API key file, then download it via GET /api/gallery/<id> to gain host command execution.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163955",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163955"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163955"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:19:18Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "7e1af0eb0b1e9357",
+      "title": "CVE-2026-163957 — rumdl 0",
+      "summary": "rumdl 0.1.12 before 0.5.0 contains a local command execution vulnerability that allows untrusted repositories to run commands through the code block tools feature. Attackers can define tool commands in a repository's .rumdl.toml that ToolExecutor::execute() runs for matching fenced code blocks when users, CI jobs, or editors run rumdl check or rumdl server.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163957",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163957"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163957"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:19:18Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "79caad18c46a95aa",
+      "title": "CVE-2026-163951 — HomeTube before 2",
+      "summary": "HomeTube before 2.16.0 contains a path traversal vulnerability in app/main.py that allows unauthenticated remote attackers to control file paths by supplying unvalidated Video name input used as base_output. Attackers can enter ../ segments, absolute paths, or yt-dlp output templates to write downloads anywhere writable, overwrite library videos, and delete library files during temporary file cleanup.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163951",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163951"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.8",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163951"
+      ],
+      "cvss": 8.8,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:19:17Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "e0b7bf8bebb619c6",
+      "title": "CVE-2026-163954 — Sozoro Bridge before 1",
+      "summary": "Sozoro Bridge before 1.163.1 contains an uncaught exception vulnerability that allows unauthenticated attackers to crash the process by sending unparseable request targets or Host headers. Attackers can send a malformed WebSocket upgrade, GET /api/gallery request, or protocol-violating frame to terminate the Bridge, ending all agent sessions, terminals and client connections.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163954",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163954"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163954"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:19:17Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "691b61817347dd97",
+      "title": "CVE-2026-163952 — Sozoro Bridge before 1",
+      "summary": "Sozoro Bridge before 1.163.1 contains a command execution vulnerability that allows attackers to run shell commands via repository-defined .gtrconfig postCreate and preRemove hooks. Attackers can plant a malicious .gtrconfig in a repository so createWorktree() or removeWorktree() executes the hook lines as the Bridge's OS user without approval.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163952",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163952"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163952"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:19:17Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "0614ee8f4c5ff771",
+      "title": "CVE-2026-163953 — Sozoro Bridge 1",
+      "summary": "Sozoro Bridge 1.58.0 before 1.163.1 contains a missing authentication vulnerability in ManagedCodexAppServer that allows local users to access an unauthenticated loopback codex app-server WebSocket. When BRIDGE_CODEX_APP_SERVER_MODE is managed, other local accounts can connect to the port and invoke command/exec to execute commands as the Bridge's OS user.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163953",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163953"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163953"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:19:17Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "2a6aa9fa6067f1ab",
+      "title": "CVE-2027-26756 — Jellyfin-MonWUI-Plugin (JMSFusion) through 3",
+      "summary": "Jellyfin-MonWUI-Plugin (JMSFusion) through 3.7.0 contains a missing authentication vulnerability in JMSFusionApiController and SliderAssetsController that allows unauthenticated attackers to change plugin configuration and read files. Attackers can POST to /Plugins/JMSFusion/Configuration to set ScriptDirectory to root, then read the Jellyfin database via /slider to steal administrator access tokens.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26756",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26756"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.3",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26756"
+      ],
+      "cvss": 9.3,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:42Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "fc40754a9b62228d",
+      "title": "CVE-2027-26730 — Cozy-Nest through 2",
+      "summary": "Cozy-Nest through 2.4.4 contains a missing authentication vulnerability in the get_image and delete_image handlers that allows unauthenticated attackers to read and delete arbitrary files via the path parameter. Attackers can send GET or DELETE requests to /cozy-nest/image to read files like /proc/self/cmdline, disclosing --api-auth and --gradio-auth credentials, or remove files.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26730",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26730"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.3",
+        "Keyword: arbitrary file",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26730"
+      ],
+      "cvss": 9.3,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:41Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "d739b3f420661e8f",
+      "title": "CVE-2027-1983 — Craft CMS let request params set an asset's stored filename when saving it through ElementsController::actionSave()(/act",
+      "summary": "Craft CMS let request params set an asset's stored filename when saving it through ElementsController::actionSave()(/actions/elements/save) or inline editing (/actions/element-indexes/save-elements). Changing filename directly skipped the extension check that renames through newFilename go through, and left the file on disk where it was. AssetsController::actionReplaceFile() (/actions/assets/replace-file), given both assetId and sourceAssetId, copies the source asset's fil...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1983",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1983"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2027-1983"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:41Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "867f6391cb619ed5",
+      "title": "CVE-2026-163938 — Cloud Commander before 19",
+      "summary": "Cloud Commander before 19.25.3 contains a stored cross-site scripting vulnerability in route() in server/route.js that serves files inline without X-Content-Type-Options or attachment headers. Attackers who place HTML or SVG files in a served directory can execute JavaScript in the application origin and invoke REST API file operations with victim rights.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163938",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163938"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "CVE referenced",
+        "Keyword: cross-site scripting"
+      ],
+      "cves": [
+        "CVE-2026-163938"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:41Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "c7c4128c6862a9f3",
+      "title": "CVE-2026-163937 — Cloud Commander before 19",
+      "summary": "Cloud Commander before 19.25.2 contains an improper restriction of excessive authentication attempts vulnerability in server/server.js that allows unauthenticated attackers to bypass login rate limiting. Attackers can rotate X-Forwarded-For header values or send Basic credentials through socket.io handshakes to make unlimited password guesses against the configured account.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163937",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163937"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.2",
+        "Keyword: bypass",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163937"
+      ],
+      "cvss": 9.2,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:40Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "b12ffa9e5db282ce",
+      "title": "CVE-2026-163932 — dword before 16",
+      "summary": "dword before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files outside the package directory. Attackers can send raw requests with ../ sequences to the /dword/ route to read arbitrary files readable by the server process, such as /etc/passwd.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163932",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163932"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163932"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:40Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "b6927da60f9ceb5e",
+      "title": "CVE-2026-163933 — Deepword before 11",
+      "summary": "Deepword before 11.0.4 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files by escaping the package directory. Attackers can send raw requests with ../ sequences to the /deepword/ route to read arbitrary files readable by the server process, such as /etc/passwd.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163933",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163933"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163933"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:40Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "7b9ae79fdacfbefc",
+      "title": "CVE-2026-163934 — qword before 1",
+      "summary": "qword before 1.1.26 contains a path traversal vulnerability in staticFn() in server/index.js that fails to confine normalized request paths to the package directory. Attackers who can reach the /qword/ route can send raw requests with ../ sequences to read arbitrary files readable by the server process.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163934",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163934"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163934"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:40Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "8e604650e65a2295",
+      "title": "CVE-2026-163935 — @cloudcmd/fileop before 9",
+      "summary": "@cloudcmd/fileop before 9.1.3 contains a path traversal vulnerability in socket.io copy, move, remove, pack and extract operations because server/operate.js does not confine resolved paths to the configured root. Authenticated attackers can send fileop socket events with ../ sequences in from and to paths to read, overwrite, move or delete files outside the root.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163935",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163935"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163935"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:40Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "277a01d01460b584",
+      "title": "CVE-2026-163931 — edward before 16",
+      "summary": "edward before 16.0.7 contains a path traversal vulnerability in staticFn() in server/index.js that allows remote attackers to read files outside the package directory. Attackers can send raw requests with ../ sequences to the /edward/ route to read arbitrary files readable by the server process, such as /etc/passwd.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163931",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163931"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163931"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:39Z",
+      "first_seen_at": "2027-01-01T23:48:11Z"
     },
     {
       "id": "fd8cb3e61487a383",
@@ -3573,7 +4178,7 @@
     {
       "id": "393bf9f4b7e7117b",
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+      "summary": "CVE-2026-160777, CVE-2026-160778. Reported by 4 source(s): NCSC-NL: https://advisories.ncsc.nl/advisory?id=NCSC-2026-0602 Canadian Centre for Cyber Security: https://cyber.gc.ca/en/alerts-advisories/halo-security-advisory-av26-1308 The Hacker News: https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html Security Affairs: https://securityaffairs.com/207013/security/u-s-cisa-adds-halo-service-solutions-halopsa-flaw-to-its-known-exploited-vulnerabilities-...",
       "url": "https://zerodaybrief.com/story/3567",
       "source_id": "zerodaybrief-latest",
       "source_name": "ZeroDay Brief",
@@ -21063,618 +21668,6 @@
       "due_date": null,
       "required_action": null,
       "published_at": "2026-12-29T02:25:29Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "ed06f0311a3c8785",
-      "title": "CVE-2026-161335 — protoc-gen-validate before 1",
-      "summary": "protoc-gen-validate before 1.3.4 contains an improper null byte neutralization vulnerability in the C++ runtime helpers IsIpv4() and IsIpv6() that allows remote attackers to bypass IP address validation. Attackers can submit a valid address followed by a NUL byte and arbitrary data in ip, ipv4, ipv6 or address fields, causing applications to accept unvalidated values.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161335",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161335"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: MEDIUM",
-        "CVSS 6.9",
-        "Keyword: bypass",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161335"
-      ],
-      "cvss": 6.9,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:29Z",
-      "first_seen_at": "2026-12-29T11:26:20Z"
-    },
-    {
-      "id": "d77567bc5fd2bf11",
-      "title": "CVE-2026-161334 — Sharkey through 2025",
-      "summary": "Sharkey through 2025.4.8 contains a server-side request forgery vulnerability in UrlPreviewService.fetchSummary() that skips private network blocking agents when no outbound proxy is configured. Unauthenticated attackers can send GET requests to the /url endpoint, directly or via public redirects, to reach loopback, link-local and private addresses and read returned metadata.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161334",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161334"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
-        "Source rating: MEDIUM",
-        "CVSS 6.9",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161334"
-      ],
-      "cvss": 6.9,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:29Z",
-      "first_seen_at": "2026-12-29T11:26:20Z"
-    },
-    {
-      "id": "300fe2c50d3939ae",
-      "title": "CVE-2026-161331 — Slidev through 53",
-      "summary": "Slidev through 53.5.2 contains a cross-site request forgery vulnerability that allows remote attackers to overwrite slide files by submitting POST requests to /__slidev/slides/<n>.json without Origin or Content-Type checks. Attackers can lure dev server users to a malicious page that submits a text/plain form setting src frontmatter to overwrite files like uno.config.ts, gaining code execution on CLI restart.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161331",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161331"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.7",
-        "Keyword: code execution",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161331"
-      ],
-      "cvss": 8.7,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:28Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "edb7e76100010b5e",
-      "title": "CVE-2026-160621 — Installations upgraded from versions earlier than 22",
-      "summary": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160621",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160621"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.5",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-160621"
-      ],
-      "cvss": 7.5,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T00:18:46Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "4b59a8092b8f8348",
-      "title": "CVE-2026-160620 — PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authentic",
-      "summary": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160620",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160620"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Source rating: CRITICAL",
-        "CVSS 9.2",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-160620"
-      ],
-      "cvss": 9.2,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T00:18:45Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "ae16703dd6d8a1ea",
-      "title": "CVE-2026-160617 — An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and appl",
-      "summary": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160617",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160617"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.1",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-160617"
-      ],
-      "cvss": 7.1,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T00:18:45Z",
-      "first_seen_at": "2026-12-29T11:26:20Z"
-    },
-    {
-      "id": "3c5d5f7d612f6f58",
-      "title": "CVE-2026-147839 — The GUI TLS listener requires a client certificate",
-      "summary": "The GUI TLS listener requires a client certificate. It trusts Client.CaCertificate and also every CA in Client.Crypto.RootCerts. Go's TLS stack only checks proof of key possession and the chain for the leaf, PeerCertificates[0]. Any further certificates the client sends are only used as unverified intermediates. The Certs authenticator then walks every certificate in PeerCertificates and checks each one against a narrower pool that holds only Client.CaCertificate. It skips...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147839",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147839"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.8",
-        "Keyword: rce",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-147839"
-      ],
-      "cvss": 8.8,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T00:18:43Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "2358fa24cd08a04e",
-      "title": "CVE-2026-52728: pluginsGLPI GenericObject — pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
-      "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
-      "source_id": "cisa-kev",
-      "source_name": "CISA KEV (Actively Exploited)",
-      "sources": [
-        {
-          "id": "cisa-kev",
-          "name": "CISA KEV (Actively Exploited)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Actively exploited (CISA KEV)",
-        "Source rating: CRITICAL",
-        "Keyword: remote code execution",
-        "Keyword: code execution",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-52728"
-      ],
-      "cvss": null,
-      "is_kev": true,
-      "is_zero_day": false,
-      "vendors": [
-        "pluginsGLPI",
-        "GenericObject",
-        "PHP"
-      ],
-      "due_date": "2027-01-01",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T23:52:04Z"
-    },
-    {
-      "id": "527d1920ed52bfe0",
-      "title": "CVE-2026-149358: CAREL boss Supervisors — CAREL boss Supervisors Use of Weak Credentials Vulnerability",
-      "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
-      "source_id": "cisa-kev",
-      "source_name": "CISA KEV (Actively Exploited)",
-      "sources": [
-        {
-          "id": "cisa-kev",
-          "name": "CISA KEV (Actively Exploited)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
-        },
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Actively exploited (CISA KEV)",
-        "Source rating: CRITICAL",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-149358"
-      ],
-      "cvss": 9.3,
-      "is_kev": true,
-      "is_zero_day": false,
-      "vendors": [
-        "CAREL",
-        "boss Supervisors"
-      ],
-      "due_date": "2027-01-01",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-29T00:00:00Z",
-      "first_seen_at": "2026-12-29T23:52:04Z"
-    },
-    {
-      "id": "92f7352d74db4516",
-      "title": "CVE-2026-161320 — Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pki.verifyCertificateChain() accepts certificates containing duplicate extension OIDs and cert.getExtension() uses only the first matching copy. A requester whose issuing CA copies requested extensions and then appends its own restrictions can place permissive basicConstraints and keyUsage values first, causing node-forge to accept the resulting certificate...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161320",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161320"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.4",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161320"
-      ],
-      "cvss": 7.4,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:37Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "85f735e5f17a4f0d",
-      "title": "CVE-2026-161318 — Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() checks only subjectAltName extensions using OID 2.5.29.17 even though node-forge also parses deprecated OID 2.5.29.7 under the same extension name. A constrained CA holder can place a forbidden name in the deprecated extension and an allowed name in the current extension so verification checks only the allowed name while...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161318",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161318"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.4",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161318"
-      ],
-      "cvss": 7.4,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:36Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "9b6cba2b14fa1600",
-      "title": "CVE-2026-161319 — Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() applies the issuing trust anchor's nameConstraints only when the last supplied certificate is not self-issued. A holder of the constrained anchor key can create a different self-issued certificate with the anchor's name, or a rollover-style CA certificate and leaf, so certificates below it are accepted for names outside t...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161319",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161319"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.4",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161319"
-      ],
-      "cvss": 7.4,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:36Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "b609ce64d91d5e45",
-      "title": "CVE-2026-161291 — Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, asn1.fromDer() bounds speculative decoding of a primitive BIT STRING by the bytes remaining in the enclosing ASN.1 structure instead of the BIT STRING's own length. A sequence of small BIT STRING values that begin an indefinite-length constructed value makes each decode rescan following siblings, causing quadratic parsing time and allowing tens of kilobytes...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161291",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161291"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.5",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161291"
-      ],
-      "cvss": 7.5,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:34Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "1120a16b0ba72ed5",
-      "title": "CVE-2026-161292 — Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, pkcs12.pkcs12FromAsn1(), pki.decryptPrivateKeyInfo(), and pki.decryptRsaPrivateKey() perform synchronous key derivation using attacker-controlled PKCS#12 MAC, PBES2, or PKCS#12 PBE iteration counts without an upper bound. A file of only a few hundred bytes can request billions of iterations or a count parsed as Infinity, blocking the process for hours or ind...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161292",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161292"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.5",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161292"
-      ],
-      "cvss": 7.5,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:34Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "003040a3b3581083",
-      "title": "CVE-2026-161304 — Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. Prior to 1.4.5, RSA public-key verify() and encrypt() operations do not limit the modulus or public exponent size accepted from certificates, certificate requests, or direct key construction. An unauthenticated peer can supply a small certificate containing a costly RSA public exponent or modulus so certificate-chain, TLS, or CSR verification performs seconds or minutes of...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161304",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161304"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.5",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161304"
-      ],
-      "cvss": 7.5,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:34Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "9228a55c4e782f66",
-      "title": "CVE-2026-161288 — Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName values literally with excluded name-constraint subtrees. A constrained CA holder can issue a certificate such as a wildcard for a parent domain that node-forge accepts even though application host matching treats it as valid for a specifically excluded host, enabling impersonation of a name the C...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.4",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161288"
-      ],
-      "cvss": 7.4,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:34Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "828b47d1fac574a7",
-      "title": "CVE-2026-161290 — Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares dNSName, rfc822Name, URI host, and commonName values with name constraints without normalizing a trailing dot. A constrained CA holder can issue a certificate for a fully qualified name ending in a dot that node-forge treats as outside an excluded subtree while common host-name parsers treat it as the excluded ho...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.4",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161290"
-      ],
-      "cvss": 7.4,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:34Z",
       "first_seen_at": "2026-12-29T11:04:31Z"
     }
   ]
