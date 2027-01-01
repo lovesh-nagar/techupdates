@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T10:08:02Z",
-  "scan_count": 13,
+  "generated_at": "2027-01-01T18:13:22Z",
+  "scan_count": 14,
   "summary": {
     "total": 600,
-    "vulnerabilities": 503,
-    "news": 97,
-    "critical": 154,
-    "high": 230,
+    "vulnerabilities": 523,
+    "news": 77,
+    "critical": 150,
+    "high": 248,
     "medium": 146,
-    "low": 70,
-    "kev_count": 25,
-    "zero_day_count": 14,
+    "low": 56,
+    "kev_count": 23,
+    "zero_day_count": 11,
     "cve_count": 516
   },
   "items": [
@@ -65,7 +65,7 @@
       ],
       "due_date": "2027-01-02",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-30T20:05:23Z"
     },
     {
@@ -119,7 +119,7 @@
       ],
       "due_date": "2027-01-01",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-30T12:53:02Z"
     },
     {
@@ -178,7 +178,7 @@
       ],
       "due_date": "2026-12-31",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -220,7 +220,7 @@
       ],
       "due_date": "2026-12-26",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -292,7 +292,7 @@
       ],
       "due_date": "2026-12-26",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -350,7 +350,7 @@
       ],
       "due_date": "2026-12-25",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -393,7 +393,7 @@
       ],
       "due_date": "2026-12-25",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -437,7 +437,7 @@
       ],
       "due_date": "2026-12-21",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -501,7 +501,7 @@
       ],
       "due_date": "2026-12-21",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -543,7 +543,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -586,7 +586,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -631,7 +631,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -674,7 +674,7 @@
       ],
       "due_date": "2026-12-31",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:26:20Z"
     },
     {
@@ -731,7 +731,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -778,7 +778,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-30T20:05:22Z"
     },
     {
@@ -820,7 +820,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-30T20:05:22Z"
     },
     {
@@ -864,13 +864,13 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "7dbaeb4defa1dcc5",
       "title": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
-      "summary": "CVE-2026-138348 8.8 HIGH 1 article 14 days ago NVD · Coverage",
+      "summary": "CVE-2026-138348 8.8 HIGH 1 article 15 days ago NVD · Coverage",
       "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1285",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -901,13 +901,13 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "892bd56fb5533e90",
       "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "summary": "CVE-2026-149556 9.3 CRITICAL 1 article 14 days ago NVD · Coverage",
+      "summary": "CVE-2026-149556 9.3 CRITICAL 1 article 15 days ago NVD · Coverage",
       "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -939,13 +939,13 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "1d1c9d2bb7dbffcd",
       "title": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-      "summary": "CVE-2026-131524 10.0 CRITICAL 3 articles 14 days ago NVD · Coverage",
+      "summary": "CVE-2026-131524 10.0 CRITICAL 3 articles 15 days ago NVD · Coverage",
       "url": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -975,13 +975,13 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "6b5955f52461e1f6",
       "title": "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "summary": "CVE-2026-135198 7.8 HIGH 1 article 15 days ago NVD · Coverage",
+      "summary": "CVE-2026-135198 7.8 HIGH 1 article 16 days ago NVD · Coverage",
       "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -1010,13 +1010,13 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "b5925dae6eaf4b4e",
       "title": "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
-      "summary": "CVE-2026-135196 7.8 HIGH 1 article 15 days ago NVD · Coverage",
+      "summary": "CVE-2026-135196 7.8 HIGH 1 article 16 days ago NVD · Coverage",
       "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1273",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -1045,13 +1045,13 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "f2e157d00dc9ce3d",
       "title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
-      "summary": "CVE-2026-132553 5.5 MEDIUM 1 article 15 days ago NVD · Coverage",
+      "summary": "CVE-2026-132553 5.5 MEDIUM 1 article 16 days ago NVD · Coverage",
       "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -1083,13 +1083,13 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "a967eeb84b35656a",
       "title": "ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
-      "summary": "CVE-2026-135197 7.8 HIGH 1 article 15 days ago NVD · Coverage",
+      "summary": "CVE-2026-135197 7.8 HIGH 1 article 16 days ago NVD · Coverage",
       "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1272",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -1118,12 +1118,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "dfc2bca2489a669a",
-      "title": "NEWSZero-dayThe Hacker Newsabout 19 hours agoZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate NetworksZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vul…",
+      "title": "NEWSZero-dayThe Hacker News1 day agoZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate NetworksZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vul…",
       "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
       "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "source_id": "attackfeed-news",
@@ -1153,12 +1153,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
       "id": "37606d98cfaa75c4",
-      "title": "SENEWSSecurityWeekabout 23 hours agoIn Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux BackdoorOther noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspect…",
+      "title": "SENEWSSecurityWeek1 day agoIn Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux BackdoorOther noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspect…",
       "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
       "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor",
       "source_id": "attackfeed-news",
@@ -1191,7 +1191,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1237,7 +1237,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T18:19:02Z"
     },
     {
@@ -1279,13 +1279,13 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "3cb61ba8b118ee89",
       "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
-      "summary": "CVE-2026-149561 7.8 HIGH 1 article 15 days ago NVD · Coverage",
+      "summary": "CVE-2026-149561 7.8 HIGH 1 article 16 days ago NVD · Coverage",
       "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
@@ -1315,12 +1315,48 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
+      "id": "11c38d95ae146e62",
+      "title": "NEWSThe Hacker Newsabout 7 hours agoProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei TemplatesProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face momen…",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: rce",
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:13:25Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
       "id": "466411540763a744",
-      "title": "NEWSRansomwareThe Hacker Newsabout 8 hours agoThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More StoriesSome of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The pe…",
+      "title": "NEWSRansomwareThe Hacker Newsabout 16 hours agoThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More StoriesSome of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The pe…",
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
       "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "source_id": "attackfeed-news",
@@ -1352,12 +1388,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2027-01-01T02:30:01Z"
     },
     {
       "id": "12909d20e172f344",
-      "title": "NEWSData breachBleeping Computerabout 18 hours agoVail Resorts data breach exposed personal info of 8.9 million guestsNearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen d…",
+      "title": "NEWSData breachBleeping Computer1 day agoVail Resorts data breach exposed personal info of 8.9 million guestsNearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen d…",
       "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
       "source_id": "attackfeed-news",
@@ -1387,12 +1423,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
       "id": "4b4aabca1a71a8aa",
-      "title": "NEWSData breachBleeping Computerabout 19 hours agoZoho confirms data breach after hackers compromise employee accountsZoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.…",
+      "title": "NEWSData breachBleeping Computer1 day agoZoho confirms data breach after hackers compromise employee accountsZoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.…",
       "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
       "source_id": "attackfeed-news",
@@ -1422,7 +1458,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1458,7 +1494,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -1493,7 +1529,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T23:52:04Z"
     },
     {
@@ -1528,7 +1564,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1563,12 +1599,47 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
+      "id": "f70d61ed017db5a8",
+      "title": "NEWSThe Hacker Newsabout 7 hours agoAI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability CountOver the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do th…",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:13:25Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
       "id": "98d3e29258be9eec",
-      "title": "NEWSThe Hacker Newsabout 3 hours agoFoxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App SecretsFoxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console…",
+      "title": "NEWSThe Hacker Newsabout 11 hours agoFoxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App SecretsFoxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console…",
       "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
       "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "source_id": "attackfeed-news",
@@ -1601,12 +1672,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2027-01-01T10:08:04Z"
     },
     {
       "id": "de214e286d3c030a",
-      "title": "NEWSCyberScoopabout 20 hours agoHow to decide what to patch in a same-day exploitation eraAttackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks…",
+      "title": "NEWSCyberScoop1 day agoHow to decide what to patch in a same-day exploitation eraAttackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks…",
       "summary": "Latest update discovered on AttackFeed News.",
       "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027",
       "source_id": "attackfeed-news",
@@ -1633,12 +1704,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
       "id": "03d57a6186f15125",
-      "title": "NEWSThe Hacker Newsabout 22 hours agoGitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting ActionsGitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat…",
+      "title": "NEWSThe Hacker News1 day agoGitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting ActionsGitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat…",
       "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
       "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "source_id": "attackfeed-news",
@@ -1670,12 +1741,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
       "id": "960de7caf6c70af9",
-      "title": "NEWSCyberScoopabout 23 hours agoThe velocity gap: AI’s cybersecurity risk is hiding in plain sightAI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the de…",
+      "title": "NEWSCyberScoop1 day agoThe velocity gap: AI’s cybersecurity risk is hiding in plain sightAI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the de…",
       "summary": "Latest update discovered on AttackFeed News.",
       "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed",
       "source_id": "attackfeed-news",
@@ -1700,50 +1771,144 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
-      "id": "31df50fb06e6dfcd",
-      "title": "NEWSBleeping Computer1 day agoVim flaw lets a crafted text file run commands when openedA vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary…",
-      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
+      "id": "dee93094f2aa6a98",
+      "title": "NEWSHackreadabout 1 hour agoNSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority ReplacementUS agencies urge organisations to replace DSA, outdated Diffie-Hellman and vulnerable elliptic curve algorithms ahead of post-quan…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement",
       "source_id": "attackfeed-news",
       "source_name": "AttackFeed News",
       "sources": [
         {
           "id": "attackfeed-news",
           "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened"
+          "url": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:13:25Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
+      "id": "01e791d9d558750e",
+      "title": "NEWSHackreadabout 4 hours agoGerman Police Hunt Russian Hacker Linked to NoName057(16)German police seek Russian national Olga Evstratova over her alleged role in developing DDoSia attack software for pro-Russian hac…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:13:25Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
+      "id": "c19813e491e1338a",
+      "title": "NEWSBleeping Computerabout 5 hours agoNew iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookiesA new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in…",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
         },
         {
           "id": "bleepingcomputer",
           "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened"
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
         }
       ],
       "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
+      "severity": "LOW",
+      "severity_weight": 1,
       "severity_reasons": [
-        "Keyword: vulnerability"
+        "General tech / security update"
       ],
       "cves": [],
       "cvss": null,
       "is_kev": false,
       "is_zero_day": false,
       "vendors": [
-        "Linux",
-        "macOS"
+        "iOS"
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
+      "published_at": "2027-01-01T18:13:25Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
+      "id": "2af8dee2903e13a3",
+      "title": "NEWSThe Hacker Newsabout 8 hours agoAnthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 YearsAnthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift…",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:13:25Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
     },
     {
       "id": "64e59c38ea92d225",
-      "title": "NEWSThe Hacker Newsabout 3 hours agoZapier Breach Exposes Customer Records and May Have Compromised API Keys and Access TokensBusiness process automation platform Zapier has disclosed a security incident involving customer records and configuration data.…",
+      "title": "NEWSThe Hacker Newsabout 11 hours agoZapier Breach Exposes Customer Records and May Have Compromised API Keys and Access TokensBusiness process automation platform Zapier has disclosed a security incident involving customer records and configuration data.…",
       "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
       "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
       "source_id": "attackfeed-news",
@@ -1773,12 +1938,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2027-01-01T10:08:04Z"
     },
     {
       "id": "6ee9cae2f27ef401",
-      "title": "NEWSBleeping Computerabout 13 hours agoVirginia declares state of emergency over escalating AI cyberattacksVirginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing…",
+      "title": "NEWSBleeping Computerabout 21 hours agoVirginia declares state of emergency over escalating AI cyberattacksVirginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing…",
       "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
       "source_id": "attackfeed-news",
@@ -1808,12 +1973,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
       "id": "0cc17b37e7d66662",
-      "title": "NEWSCyberScoopabout 16 hours agoFirst-known exploit chain against Apple’s iOS 27 has some unusual featuresThe hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known expl…",
+      "title": "NEWSCyberScoopabout 24 hours agoFirst-known exploit chain against Apple’s iOS 27 has some unusual featuresThe hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known expl…",
       "summary": "Latest update discovered on AttackFeed News.",
       "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify",
       "source_id": "attackfeed-news",
@@ -1841,12 +2006,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
       "id": "f106b38866b62a6b",
-      "title": "NEWSHackreadabout 17 hours agoHackers Use Fake Microsoft Updates to Install Data-Stealing Browser ExtensionsHackers are using fake Microsoft updates to install malicious browser extensions on Windows PCs, targeting banking credentials, se…",
+      "title": "NEWSHackread1 day agoHackers Use Fake Microsoft Updates to Install Data-Stealing Browser ExtensionsHackers are using fake Microsoft updates to install malicious browser extensions on Windows PCs, targeting banking credentials, se…",
       "summary": "Latest update discovered on AttackFeed News.",
       "url": "https://hackread.com/hackers-fake-microsoft-updates-data-browser-extensions",
       "source_id": "attackfeed-news",
@@ -1874,12 +2039,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
       "id": "618540b21fc58be4",
-      "title": "NEWSThe Registerabout 17 hours agoNSA names the crypto algos AI has weakened, ruins NYE plans everywhereSorry, security teams: You've got a lot of work to do",
+      "title": "NEWSThe Register1 day agoNSA names the crypto algos AI has weakened, ruins NYE plans everywhereSorry, security teams: You've got a lot of work to do",
       "summary": "Latest update discovered on AttackFeed News.",
       "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
       "source_id": "attackfeed-news",
@@ -1906,12 +2071,12 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
       "id": "543b938e5a4318a0",
-      "title": "NEWSBleeping Computerabout 18 hours agoAnthropic confirms failed cyberattacks amid Google AI breachAnthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole c…",
+      "title": "NEWSBleeping Computer1 day agoAnthropic confirms failed cyberattacks amid Google AI breachAnthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole c…",
       "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
       "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
       "source_id": "attackfeed-news",
@@ -1941,12 +2106,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T21:54:28Z"
     },
     {
       "id": "bbd68e5a9fcfd6b5",
-      "title": "NEWSHackreadabout 20 hours agoARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health HospitalsOrlando Health begins restoring IT systems after an ARTEX AI-assisted cyberattack disrupted electronic health records and patient…",
+      "title": "NEWSHackread1 day agoARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health HospitalsOrlando Health begins restoring IT systems after an ARTEX AI-assisted cyberattack disrupted electronic health records and patient…",
       "summary": "Latest update discovered on AttackFeed News.",
       "url": "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network",
       "source_id": "attackfeed-news",
@@ -1971,12 +2136,12 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
       "id": "871c850320bbe9c8",
-      "title": "SENEWSSecurityWeekabout 24 hours agoZoho Customer Data Exfiltrated in Social Engineering AttackHackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer D…",
+      "title": "SENEWSSecurityWeek1 day agoZoho Customer Data Exfiltrated in Social Engineering AttackHackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer D…",
       "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
       "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack",
       "source_id": "attackfeed-news",
@@ -2006,7 +2171,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -2036,7 +2201,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -2074,7 +2239,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
     },
     {
@@ -2109,8 +2274,1167 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
+      "published_at": "2027-01-01T18:13:25Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "fd8cb3e61487a383",
+      "title": "CVE-2026-163922 — jmal-cloud-server before 2",
+      "summary": "jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in UserServiceImpl.updatePass and resetPass that allows low-privilege users to change any account's password. Attackers can send a client-supplied id to PUT /api/user/update-pass or /api/user/reset-pass to set or reset administrator passwords and take over accounts.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163922",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163922"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: bypass",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163922"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:38Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "b6a0360d1ccde3cc",
+      "title": "CVE-2026-163923 — jmal-cloud-server before 2",
+      "summary": "jmal-cloud-server before 2.16.11 contains a mass assignment vulnerability in UserServiceImpl.update that allows authenticated users to modify roles and groups via PUT /api/user/update. Low-privilege users holding the default sys:user:update authority can submit a crafted ConsumerDTO to assign themselves the Administrators role.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163923",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163923"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163923"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:38Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "735fbb961e9c6a06",
+      "title": "CVE-2026-163924 — jmal-cloud-server before 2",
+      "summary": "jmal-cloud-server before 2.16.11 contains an authorization bypass vulnerability in OssController presign endpoints that lack permission annotations and ownership checks on objectName. Authenticated attackers can request presigned upload and download URLs signed with another user's OSS credentials to read and write objects in that user's storage.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163924",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163924"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.6",
+        "Keyword: bypass",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163924"
+      ],
+      "cvss": 8.6,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:38Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "63dd41b6c0035800",
+      "title": "CVE-2026-163919 — jmal-cloud-server before 2",
+      "summary": "jmal-cloud-server before 2.16.11 contains a path traversal vulnerability in MultipartUpload that allows attackers holding a folder share link to manipulate files via unvalidated chunked upload identifiers. Attackers can send crafted identifiers to POST /api/public/merge or /api/public/upload to recursively delete other users' storage directories and write chunk data outside the chunk store.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163919",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163919"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.8",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163919"
+      ],
+      "cvss": 8.8,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:37Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "776e630bb06a9928",
+      "title": "CVE-2026-163920 — jmal-cloud-server before 2",
+      "summary": "jmal-cloud-server before 2.16.11 contains a server-side request forgery vulnerability in MarkdownServiceImpl.uploadMarkdownLinkImage that fetches client-supplied URLs without restricting internal destinations. Authenticated attackers with cloud:file:upload permission can send crafted URLs to the upload-markdown-link-image endpoint to reach loopback, private, or link-local services and read full responses via returned share URLs.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163920",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163920"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.3",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163920"
+      ],
+      "cvss": 8.3,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T17:17:37Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "481b56213f256c8e",
+      "title": "CVE-2027-26739 — DeskDuet 9",
+      "summary": "DeskDuet 9.0.0 before 9.1.0 contains an authentication bypass vulnerability in vncd that allows agents with limited tokens to gain full scopes through an unauthenticated loopback health-check listener on port 6079. Attackers holding browser:observe and browser:act scoped tokens can open the loopback listener in the desktop Chromium and script exec, read_file and write_file calls to run commands and access files as the desktop user.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26739",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26739"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: authentication bypass",
+        "Keyword: bypass",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26739"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Chrome"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:35Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "0edc89086d0a5d33",
+      "title": "CVE-2027-26738 — Spektral through 1",
+      "summary": "Spektral through 1.3.1 contains an insecure deserialization vulnerability in load_binary() that passes dataset files to joblib.load() and pickle.load() without integrity checks. Attackers can supply crafted ind.<name>.<suffix> files loaded by the citation dataset loader's _read_file() to execute Python code with the process's privileges.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26738",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26738"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "Keyword: deserialization",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26738"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Python"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:35Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "c6b186056b26f8f7",
+      "title": "CVE-2027-26736 — DeepKE through 2",
+      "summary": "DeepKE through 2.2.7 contains an insecure deserialization vulnerability in load_pkl() within ioUtils.py that calls pickle.load() on caller-supplied paths without a restricted unpickler. Attackers can supply a crafted vocab.pkl or preprocessed data .pkl file loaded by extraction predict or run scripts to execute Python code with process privileges.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26736",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26736"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "Keyword: deserialization",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26736"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Python"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:34Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "71926e251bca047f",
+      "title": "CVE-2027-26737 — GluonCV through 0",
+      "summary": "GluonCV through 0.10.5.post0 contains an insecure deserialization vulnerability in load_pickle() that passes caller-supplied files to pickle.load() without a restricted unpickler. Attackers can supply a crafted motion dataset with a malicious annotation pickle, which _load_pickle() prefers over the annotation file, to execute Python code with the loading process's privileges.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26737",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26737"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "Keyword: deserialization",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26737"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Python"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:34Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "f52ee63eb6c674a5",
+      "title": "CVE-2027-26734 — BEIR through 2",
+      "summary": "BEIR through 2.2.0 contains an insecure deserialization vulnerability in pickle_load() that passes caller-supplied files to pickle.load() without integrity checks or a restricted unpickler. Attackers can supply crafted precomputed embeddings files loaded by DenseRetrievalExactSearch.search_from_files() to execute Python code with the privileges of the process.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26734",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26734"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "Keyword: deserialization",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26734"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Python"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:33Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "d42e2e06a5a615fb",
+      "title": "CVE-2027-26735 — Sniffles 2",
+      "summary": "Sniffles 2.0.1 through 2.8.1 contains an insecure deserialization vulnerability in SNFileBase.unserialize_block() that passes .snf block data to pickle.loads() without a restricted unpickler. Attackers can supply a crafted .snf file that a user loads, such as for multi-sample calling, to execute Python code with Sniffles process privileges.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26735",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26735"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "Keyword: deserialization",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26735"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Python"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:33Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "ecd7a6ecadd08a8e",
+      "title": "CVE-2026-163905 — NocoBase before 2",
+      "summary": "NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like uiSchemaTemplates:get to read other users' e-mails and roles and grant themselves the admin role.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163905",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163905"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.3",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163905"
+      ],
+      "cvss": 9.3,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:32Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "c592f132cfa7cd98",
+      "title": "CVE-2026-163906 — NocoBase before 2",
+      "summary": "NocoBase before 2.2.57 contains a path traversal vulnerability in the @nocobase/server gateway that allows unauthenticated attackers to read arbitrary files via unvalidated package names under /static/plugins/. Attackers can supply a .. package segment with backslash-separated paths to read /etc/passwd, the AES key, or JWT secret and forge root tokens.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163906",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163906"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163906"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:32Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "c05c80f0216a5948",
+      "title": "CVE-2026-163907 — HyScribe before 0",
+      "summary": "HyScribe before 0.2.13 contains an inefficient algorithmic complexity vulnerability in parse_slug_list() that allows unauthenticated remote attackers to exhaust CPU through quadratic duplicate slug removal. Attackers can send requests with tens of thousands of distinct slugs in the subtype parameter of /wp-json/wp/v2/search or the status parameter of /wp-json/wp/v2/posts. The work keeps running on blocking threads after the connections close, denying uncached pages, search...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163907",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163907"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163907"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:32Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "3909312f9b2101d8",
+      "title": "CVE-2027-26731 — Phpscript-sgh through 1",
+      "summary": "Phpscript-sgh through 1.5.0 contains an unauthenticated sql injection vulnerability in src/admin/transactions-ajax.php, which omits the admin session check and interpolates the member_id POST parameter into a query. Attackers can send a UNION SELECT payload in member_id with op=atloan_id to read database contents, including administrator usernames and password hashes from sgh_admins.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26731",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26731"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: sql injection",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26731"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "PHP"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:32Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "3c5e3384a7e2e8da",
+      "title": "CVE-2026-163904 — PostGIS before 3",
+      "summary": "PostGIS before 3.3.11, 3.4.7, 3.5.8, 3.6.5, and 3.7.1 contains a stored sql injection vulnerability in the postgis_topology extension that allows database roles to inject SQL via unescaped topology names. Attackers able to modify topology.topology can store a name containing a double quote, so SQL runs with a superuser's privileges when they call GetNodeByPoint() or similar functions.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163904",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163904"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.6",
+        "Keyword: sql injection",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163904"
+      ],
+      "cvss": 8.6,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:31Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "27e916263c271f11",
+      "title": "CVE-2026-163899 — bloodpdf before 1",
+      "summary": "bloodpdf before 1.7.0 contains an inefficient algorithmic complexity vulnerability that allows attackers to exhaust CPU or memory by supplying crafted HTML or CSS for rendering. Attackers can submit a roughly 1 KB document exploiting unbounded backtracking in css_matches_complex_at() or GSUB lookup recursion in embedded fonts to hang rendering and deny service.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163899",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163899"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163899"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:30Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "7cc1fe65f5afc523",
+      "title": "CVE-2026-163900 — horizon-server before nightly-2026-12-25 contains an allocation of resources without limits vulnerability in run() in pr",
+      "summary": "horizon-server before nightly-2026-12-25 contains an allocation of resources without limits vulnerability in run() in proxy/session.rs that allows remote clients to accumulate unlimited held sessions. Attackers can repeat logins while the backing game is down or restarting, exhausting threads and memory and keeping legitimate players out.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163900",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163900"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.2",
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163900"
+      ],
+      "cvss": 8.2,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:30Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "221f6c3fb352466b",
+      "title": "CVE-2026-163891 — PGYER CodeFever before commit a698d5a contains a two-factor authentication bypass vulnerability that allows attackers wi",
+      "summary": "PGYER CodeFever before commit a698d5a contains a two-factor authentication bypass vulnerability that allows attackers with a user's password to brute force verification codes. Attackers can send repeated requests to POST /user/verify without attempt limits, or authenticate via Git over HTTP using only credentials, to access accounts and repositories.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163891",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163891"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.1",
+        "Keyword: authentication bypass",
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163891"
+      ],
+      "cvss": 9.1,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:29Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "95e035316ff11ba1",
+      "title": "CVE-2026-163890 — PGYER CodeFever before commit a698d5a contains an incorrect authorization vulnerability that allows disabled users to re",
+      "summary": "PGYER CodeFever before commit a698d5a contains an incorrect authorization vulnerability that allows disabled users to retain access because u_status is checked only at web login. Disabled users can reuse existing sessions accepted by APIAuth or authenticate via authHTTP_get() to clone and push repositories over Git HTTP.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163890",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163890"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.6",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163890"
+      ],
+      "cvss": 8.6,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:29Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "8d429c2a74754106",
+      "title": "CVE-2026-163892 — Aureus ERP before 1",
+      "summary": "Aureus ERP before 1.8.1 contains an authorization bypass vulnerability in the AcceptInvitation Livewire component, which lets holders of an earlier invitation claim other pending invitations because the invitation property is not marked #[Locked]. Attackers can change the invitation ID in a Livewire update request to another sequential pending invitation with a chosen password, taking over that account with the default invited-user role.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163892",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163892"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 7.7",
+        "Keyword: bypass",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163892"
+      ],
+      "cvss": 7.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:29Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "aa4439e7bf351826",
+      "title": "CVE-2026-163887 — huggingface_hub 1",
+      "summary": "huggingface_hub 1.9.0 before 1.29.0 contains an insecure deserialization vulnerability in _load_sharded_checkpoint() that allows attackers to bypass safetensors validation using an extension-only shard name. Attackers can publish a model repository whose index lists a shard named exactly .safetensors, causing torch.load(weights_only=False) to execute code when users call load_torch_model().",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163887",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163887"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: deserialization",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163887"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:28Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "9ed075280a5f8d1c",
+      "title": "CVE-2026-163888 — calibre before 9",
+      "summary": "calibre before 9.22.0 contains an incomplete recipe filter in is_recipe_fmt() that allows authenticated Content server users to execute code by bypassing recipe format checks. Attackers with default write access can upload a ZIP containing a .recipe file or a reoriginal_cipe format, then trigger conversion so RecipeInput executes embedded Python as the calibre-server account.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163888",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163888"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "Keyword: bypass",
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-163888"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Python"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:28Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "6e6a936bd8b1df7e",
+      "title": "CVE-2026-163880 — Countly Server before 24",
+      "summary": "Countly Server before 24.05.53 and 25.03.0 before 25.03.53-LTS contains a prototype pollution vulnerability that allows unauthenticated attackers to pollute Object.prototype by submitting event segmentation values of __proto__ to the /i endpoint. Attackers who know a public app_key can send crafted events that deepMerge() later merges into the API worker's prototype, corrupting analytics for every application and persisting across restarts.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163880",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163880"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.7",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163880"
+      ],
+      "cvss": 8.7,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:27Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "0a15373ff6ca873e",
+      "title": "CVE-2026-163881 — Paid Memberships Pro before 3",
+      "summary": "Paid Memberships Pro before 3.8.8 contains an information disclosure vulnerability in PMPro_Field file upload handling that stores user field uploads at predictable paths without random components. Unauthenticated attackers who know or guess a member's login and file name can download files from the pmpro-register-helper uploads directory, even after account deletion.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163881",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163881"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.2",
+        "CVE referenced",
+        "Keyword: information disclosure"
+      ],
+      "cves": [
+        "CVE-2026-163881"
+      ],
+      "cvss": 8.2,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T15:17:27Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "1fe6179b9d2a4a9a",
+      "title": "CVE-2026-160013 — Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gall",
+      "summary": "Improper Control of Generation of Code ('Code Injection') vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Remote Code Inclusion.This issue affects Contest Gallery: from n/a before 35.0.3.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160013",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160013"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.9",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-160013"
+      ],
+      "cvss": 9.9,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T14:18:42Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "d1c3d3f94f31baa5",
+      "title": "CVE-2027-26722 — Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WebberZone Top 10",
+      "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WebberZone Top 10 top-10 allows Blind SQL Injection.This issue affects Top 10: from n/a before 4.8.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26722",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26722"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.5",
+        "Keyword: sql injection",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2027-26722"
+      ],
+      "cvss": 8.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T13:17:23Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "97f090de922b8c73",
+      "title": "CVE-2026-159999 — Cross-Site Request Forgery (CSRF) vulnerability in Iqonic Design KiviCare kivicare-clinic-management-system allows Cross",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Iqonic Design KiviCare kivicare-clinic-management-system allows Cross Site Request Forgery.This issue affects KiviCare: from n/a before 4.5.7.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159999",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159999"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.8",
+        "CVE referenced",
+        "Keyword: csrf"
+      ],
+      "cves": [
+        "CVE-2026-159999"
+      ],
+      "cvss": 8.8,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T11:17:44Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "c614c2f03d44c601",
+      "title": "CVE-2026-159995 — Cross-Site Request Forgery (CSRF) vulnerability in Sublium Subscriptions for WooCommerce by Sublium sublium-subscription",
+      "summary": "Cross-Site Request Forgery (CSRF) vulnerability in Sublium Subscriptions for WooCommerce by Sublium sublium-subscriptions-for-woocommerce allows Cross Site Request Forgery.This issue affects Subscriptions for WooCommerce by Sublium: from n/a before 1.3.0.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159995",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159995"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.8",
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: csrf"
+      ],
+      "cves": [
+        "CVE-2026-159995"
+      ],
+      "cvss": 8.8,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T11:17:43Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "52d7dce905cf4055",
+      "title": "CVE-2026-159985 — Improper Control of Generation of Code ('Code Injection') vulnerability in POSIMYTH Innovations WDesignkit wdesignkit al",
+      "summary": "Improper Control of Generation of Code ('Code Injection') vulnerability in POSIMYTH Innovations WDesignkit wdesignkit allows Remote Code Inclusion.This issue affects WDesignkit: from n/a before 2.9.1.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159985",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159985"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.0",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-159985"
+      ],
+      "cvss": 8.0,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T11:17:43Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "4d3195b27f44bb94",
+      "title": "CVE-2027-1980 — Postiz uploads large media files to Cloudflare R2 in parts",
+      "summary": "Postiz uploads large media files to Cloudflare R2 in parts. The browser asks the backend to start an upload, to sign each part and to complete or cancel the upload. The backend took the file name, the upload identifier and the part number of these requests as sent and did not check that they were present or that the file name was one it had issued. A request that left out the upload identifier reached the storage as an ordinary write or delete of the named file. A signed-i...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1980",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1980"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.1",
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2027-1980"
+      ],
+      "cvss": 8.1,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Cloudflare"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T10:17:26Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
+    },
+    {
+      "id": "8e1e404cdc70f5bc",
+      "title": "CVE-2027-1979 — Postiz identifies a signed-in user by a session cookie",
+      "summary": "Postiz identifies a signed-in user by a session cookie. On installations served over HTTPS the cookie was marked to be sent on requests from any website, and the backend accepted form-encoded request bodies without checking where a request came from and without a request token. This is a cross-site request forgery flaw in the backend's session handling. A page on another website could therefore submit a form to the backend from the browser of a signed-in user. The browser...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1979",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-1979"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.1",
+        "CVE referenced",
+        "Keyword: flaw"
+      ],
+      "cves": [
+        "CVE-2027-1979"
+      ],
+      "cvss": 8.1,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T10:17:25Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
     },
     {
       "id": "53d6d1e0fe404d47",
@@ -2141,43 +3465,6 @@
       "required_action": null,
       "published_at": "2027-01-01T10:08:04Z",
       "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "153918d6176a89fe",
-      "title": "NEWSThe Hacker News1 day agoNSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI DiscoveriesThe U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchan…",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Exchange"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
-      "first_seen_at": "2026-12-31T07:57:42Z"
     },
     {
       "id": "3e80239c33925dd7",
@@ -2213,74 +3500,75 @@
       "first_seen_at": "2026-12-31T07:57:42Z"
     },
     {
-      "id": "04d40ad366e0b0af",
-      "title": "NEWSThe Hacker News1 day agoZoho Confirms Hackers Stole Customer Data After Compromising Two Employee AccountsAttackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy infor…",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
+      "id": "10cb24a683d59d5a",
+      "title": "CVE-2026-156884 — Pexip Infinity before 41",
+      "summary": "Pexip Infinity before 41.3, plus 42.0 and 42.1, is affected by improper input validation that allows a remote attacker to trigger an abort or execute code remotely as an unprivileged user on a Pexip Infinity Conferencing Node.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156884",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156884"
         }
       ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
       "severity_reasons": [
-        "General tech / security update"
+        "Source rating: CRITICAL",
+        "CVSS 9.8",
+        "CVE referenced",
+        "Keyword: cve-"
       ],
-      "cves": [],
-      "cvss": null,
+      "cves": [
+        "CVE-2026-156884"
+      ],
+      "cvss": 9.8,
       "is_kev": false,
       "is_zero_day": false,
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
-      "first_seen_at": "2026-12-31T07:57:42Z"
+      "published_at": "2027-01-01T07:18:08Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
     },
     {
-      "id": "2dc73d200a53e785",
-      "title": "NEWSThe Hacker News1 day agoAI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell DisclosureAn artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days befor…",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
+      "id": "449fdd367398d8ef",
+      "title": "CVE-2026-138584 — Pexip Infinity before 42",
+      "summary": "Pexip Infinity before 42.2 is affected by improper input validation that allows a remote attacker to cause a denial of service of a Pexip Infinity Conferencing Node through excessive resource consumption.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138584",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138584"
         }
       ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
       "severity_reasons": [
-        "General tech / security update"
+        "Source rating: HIGH",
+        "CVSS 8.6",
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: denial of service"
       ],
-      "cves": [],
-      "cvss": null,
+      "cves": [
+        "CVE-2026-138584"
+      ],
+      "cvss": 8.6,
       "is_kev": false,
       "is_zero_day": false,
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T10:08:04Z",
-      "first_seen_at": "2026-12-31T07:57:42Z"
+      "published_at": "2027-01-01T07:18:08Z",
+      "first_seen_at": "2027-01-01T18:13:29Z"
     },
     {
       "id": "393bf9f4b7e7117b",
@@ -6342,6 +7630,44 @@
       "first_seen_at": "2026-12-31T16:13:42Z"
     },
     {
+      "id": "31df50fb06e6dfcd",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened",
+      "source_id": "bleepingcomputer",
+      "source_name": "BleepingComputer",
+      "sources": [
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Linux",
+        "macOS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-31T08:15:23Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
       "id": "31b7766946b8ca30",
       "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
       "summary": "CVE-2026-76430 7.5 HIGH 1 article 14 days ago NVD · Coverage",
@@ -7683,6 +9009,78 @@
       "first_seen_at": "2026-12-31T16:13:42Z"
     },
     {
+      "id": "153918d6176a89fe",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source_id": "thehackernews",
+      "source_name": "The Hacker News",
+      "sources": [
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Exchange"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-31T02:17:50Z",
+      "first_seen_at": "2026-12-31T07:57:42Z"
+    },
+    {
+      "id": "04d40ad366e0b0af",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source_id": "thehackernews",
+      "source_name": "The Hacker News",
+      "sources": [
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-31T01:18:44Z",
+      "first_seen_at": "2026-12-31T07:57:42Z"
+    },
+    {
       "id": "0f7d8911cc5da717",
       "title": "CVE-2026-162838 — BaaRai ARTEX from 0",
       "summary": "BaaRai ARTEX from 0.7.1 before 0.7.3 contains an egress policy bypass in the shared-browser guard that allows prompt-injected agents to reach internal services by using the unblocked browser_evaluate tool. Attackers can build URLs at runtime with String.fromCharCode to evade URL extraction, navigate Chromium to loopback, RFC1918, or IMDS addresses, and read responses via browser_snapshot.",
@@ -8257,6 +9655,41 @@
       "required_action": null,
       "published_at": "2026-12-31T01:18:16Z",
       "first_seen_at": "2026-12-31T07:57:43Z"
+    },
+    {
+      "id": "2dc73d200a53e785",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source_id": "thehackernews",
+      "source_name": "The Hacker News",
+      "sources": [
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-31T01:14:13Z",
+      "first_seen_at": "2026-12-31T07:57:42Z"
     },
     {
       "id": "62efa142848e7b26",
@@ -19933,6 +21366,11 @@
           "id": "cisa-kev",
           "name": "CISA KEV (Actively Exploited)",
           "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
+        },
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358"
         }
       ],
       "category": "vulnerability",
@@ -19947,7 +21385,7 @@
       "cves": [
         "CVE-2026-149358"
       ],
-      "cvss": null,
+      "cvss": 9.3,
       "is_kev": true,
       "is_zero_day": false,
       "vendors": [
@@ -20237,1390 +21675,6 @@
       "due_date": null,
       "required_action": null,
       "published_at": "2026-12-28T23:18:34Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "802b2bd1ff6645a0",
-      "title": "CVE-2026-160790 — MikoPBX through 2026",
-      "summary": "MikoPBX through 2026.11.1 contains an unauthenticated path traversal vulnerability in the /pbxcore/api/cdr/v2/playback endpoint, where the nginx location validates the view parameter and then removes every occurrence of the document root from it with string.gsub, allowing the removal to reassemble traversal sequences and blocked file extensions after validation. Unauthenticated remote attackers can read arbitrary files from the appliance, including /etc/passwd and the miko...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160790",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160790"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.7",
-        "Keyword: path traversal",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-160790"
-      ],
-      "cvss": 8.7,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Nginx"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:33Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "7d9cdc13ff745e48",
-      "title": "CVE-2026-161287 — Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript",
-      "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. In 1.4.5, pki.verifyCertificateChain() repeatedly scans long commonName and dNSName values while checking wildcard names against excluded name-constraint subtrees. An unauthenticated TLS peer or certificate submitter can provide an untrusted chain containing either a very long commonName made of asterisk characters, which is slow even with one excluded subtree, or a long dN...",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161287",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161287"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.5",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161287"
-      ],
-      "cvss": 7.5,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:33Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "5e36c853b4ddc1c0",
-      "title": "CVE-2026-158422 — A second-order OS command injection vulnerability exists in the TMP IPv6 firewall configuration controller of Deco W8100",
-      "summary": "A second-order OS command injection vulnerability exists in the TMP IPv6 firewall configuration controller of Deco W8100 V1.6. An authenticated administrator can exploit this vulnerability by injecting shell syntax into a firewall rule's protocol field and subsequently modifying or deleting the rule. Successful exploitation may allow arbitrary OS command execution with root privileges.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158422",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158422"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.5",
-        "Keyword: command injection",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-158422"
-      ],
-      "cvss": 8.5,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T23:18:32Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "c6b782432c671be3",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T22:51:08Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "18adaa5616cfa8a4",
-      "title": "Blackboard confirms security breach behind global LMS outage",
-      "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T21:37:41Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "3605c8090b557835",
-      "title": "[RCE, Critical] nu.validator:validator, vnu-jar: Validator has remote code execution in the checker service through request-supplied schemas",
-      "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
-      "url": "https://zerodaybrief.com/story/3547",
-      "source_id": "zerodaybrief-latest",
-      "source_name": "ZeroDay Brief",
-      "sources": [
-        {
-          "id": "zerodaybrief-latest",
-          "name": "ZeroDay Brief",
-          "url": "https://zerodaybrief.com/story/3547"
-        },
-        {
-          "id": "cisa-kev",
-          "name": "CISA KEV (Actively Exploited)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: remote code execution",
-        "Keyword: code execution",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161211"
-      ],
-      "cvss": null,
-      "is_kev": true,
-      "is_zero_day": false,
-      "vendors": [
-        "GitHub",
-        "Validator",
-        "Nu.Validator"
-      ],
-      "due_date": "2027-01-01",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-28T21:00:15Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
-    },
-    {
-      "id": "a202cce9e88f9be6",
-      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: zero-day",
-        "Keyword: exploit code",
-        "Keyword: vulnerability"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": true,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T19:59:35Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "38d99e058ae28099",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
-      "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: 0-day"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": true,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T17:00:39Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "25cd586db4c24d28",
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "summary": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. \"One reached a company's",
-      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "React"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T16:27:40Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "4f0ea43b164b5f1a",
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
-      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: backdoor"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Python"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T16:09:24Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "574c930342af3379",
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
-      "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Windows"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T16:04:50Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "49fdd605ecb553e7",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
-      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T15:47:05Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "26bdf62190383578",
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T15:45:22Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "b97ad33d208085b4",
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Windows",
-        "macOS"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T15:23:54Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "3c772d695f20526e",
-      "title": "Microsoft to disable Exchange Online basic auth by default in January",
-      "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Microsoft",
-        "Exchange"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T14:39:18Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "ea4d217117676b44",
-      "title": "Microsoft Teams now lets admins block custom file extensions",
-      "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Microsoft",
-        "Teams"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T13:28:56Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "a5597d1d57501c37",
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Spring"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T12:23:41Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "375a2db91b4e4216",
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "sources": [
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: rce"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T12:15:22Z",
-      "first_seen_at": "2026-12-29T11:04:32Z"
-    },
-    {
-      "id": "fde20f300c4f61d9",
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "sources": [
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T09:57:23Z",
-      "first_seen_at": "2026-12-29T11:04:32Z"
-    },
-    {
-      "id": "706a3300956bb77d",
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "sources": [
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T09:04:53Z",
-      "first_seen_at": "2026-12-29T11:04:32Z"
-    },
-    {
-      "id": "e5a830b5649d7c90",
-      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-      "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "sources": [
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T07:50:08Z",
-      "first_seen_at": "2026-12-29T11:04:32Z"
-    },
-    {
-      "id": "73350049cdf0b984",
-      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-      "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "sources": [
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: zero-day"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": true,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T07:27:09Z",
-      "first_seen_at": "2026-12-29T11:04:32Z"
-    },
-    {
-      "id": "fe5e5d7699d51489",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
-      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: critical flaw",
-        "Keyword: bypass",
-        "Keyword: advisory"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Nginx",
-        "GitHub",
-        "PHP"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T05:46:55Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "e5ddf76ec7b093b0",
-      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-      "summary": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026",
-      "source_id": "securityweek",
-      "source_name": "SecurityWeek",
-      "sources": [
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: data breach"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T05:41:08Z",
-      "first_seen_at": "2026-12-29T11:04:32Z"
-    },
-    {
-      "id": "4c99883d07d4c418",
-      "title": "[RCE, Unauthenticated, Critical] Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "summary": "CVE-2026-149118. Reported by 1 source(s): The Hacker News: https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "url": "https://zerodaybrief.com/story/3515",
-      "source_id": "zerodaybrief-latest",
-      "source_name": "ZeroDay Brief",
-      "sources": [
-        {
-          "id": "zerodaybrief-latest",
-          "name": "ZeroDay Brief",
-          "url": "https://zerodaybrief.com/story/3515"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: unauthenticated rce",
-        "Keyword: rce",
-        "CVE referenced",
-        "Keyword: flaw"
-      ],
-      "cves": [
-        "CVE-2026-149118"
-      ],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Apache"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T05:15:18Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
-    },
-    {
-      "id": "c9236509423e6aa4",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
-      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: rce"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "GitHub"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T04:34:56Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "7554ecbe47e372d1",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
-      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: unauthenticated rce",
-        "Keyword: rce",
-        "Keyword: vulnerability"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Apache"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T04:16:20Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "6b6899539012a119",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
-      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Teams"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T03:49:24Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "b49545ecb5bde28e",
-      "title": "[Widely used] New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "summary": "CVE-2, CVE-2019-10639, CVE-2023-20585, CVE-2023-52879, CVE-2024-14040, CVE-2024-35948, CVE-2024-40954, CVE-2024-41008, CVE-2024-42107, CVE-2024-42139, CVE-2024-44951, CVE-2024-46742, CVE-2024-49940, CVE-2024-52560, CVE-2024-53056, CVE-2024-56544, CVE-2024-56552, CVE-2024-56702, CVE-2024-56712, CVE-2024-57809, CVE-2024-57857, CVE-2024-57976, CVE-2024-58012, CVE-2024-58094, CVE-2024-58095, CVE-2025-10263, CVE-2025-21687, CVE-2025-21696, CVE-2025-21985, CVE-2025-22104, CVE-20...",
-      "url": "https://zerodaybrief.com/story/3455",
-      "source_id": "zerodaybrief-latest",
-      "source_name": "ZeroDay Brief",
-      "sources": [
-        {
-          "id": "zerodaybrief-latest",
-          "name": "ZeroDay Brief",
-          "url": "https://zerodaybrief.com/story/3455"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: bypass",
-        "CVE referenced",
-        "Keyword: flaw"
-      ],
-      "cves": [
-        "CVE-2019-10639",
-        "CVE-2023-20585",
-        "CVE-2023-52879",
-        "CVE-2024-14040",
-        "CVE-2024-35948",
-        "CVE-2024-40954",
-        "CVE-2024-41008",
-        "CVE-2024-42107",
-        "CVE-2024-42139",
-        "CVE-2024-44951",
-        "CVE-2024-46742",
-        "CVE-2024-49940",
-        "CVE-2024-52560",
-        "CVE-2024-53056",
-        "CVE-2024-56544",
-        "CVE-2024-56552",
-        "CVE-2024-56702",
-        "CVE-2024-56712",
-        "CVE-2024-57809",
-        "CVE-2024-57857",
-        "CVE-2024-57976",
-        "CVE-2024-58012",
-        "CVE-2024-58094",
-        "CVE-2024-58095",
-        "CVE-2025-10263",
-        "CVE-2025-21687",
-        "CVE-2025-21696",
-        "CVE-2025-21985",
-        "CVE-2025-22104"
-      ],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Linux"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-28T01:30:10Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
-    },
-    {
-      "id": "dbc8f9f48ba4e725",
-      "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator — Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-      "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
-      "source_id": "cisa-kev",
-      "source_name": "CISA KEV (Actively Exploited)",
-      "sources": [
-        {
-          "id": "cisa-kev",
-          "name": "CISA KEV (Actively Exploited)",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Actively exploited (CISA KEV)",
-        "Source rating: CRITICAL",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-155261"
-      ],
-      "cvss": null,
-      "is_kev": true,
-      "is_zero_day": false,
-      "vendors": [
-        "Rocket Software",
-        "Rocket Terminal Emulator"
-      ],
-      "due_date": "2026-12-31",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2026-12-28T00:00:00Z",
-      "first_seen_at": "2026-12-29T11:04:30Z"
-    },
-    {
-      "id": "2d4b25cc824eeaca",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: data breach"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-27T16:40:59Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "5eefcfe0036f2622",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: data breach"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-27T15:37:46Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "4eab40438d6eb0ba",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: rce"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-26T16:49:38Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "7139de57a9bedc75",
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
-      "source_id": "bleepingcomputer",
-      "source_name": "BleepingComputer",
-      "sources": [
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals"
-        }
-      ],
-      "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
-        "Keyword: vulnerability"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Exchange"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-26T15:32:34Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "e2f7fc1710f01712",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-26T08:47:44Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "5be785c933a9d034",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "summary": "CVE-2026-159651. Reported by 7 source(s): The Hacker News: https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html BleepingComputer: https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/ Security Affairs: https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html Security Affairs: https://securityaffairs.com/206492/cyber-warfa...",
-      "url": "https://zerodaybrief.com/story/3495",
-      "source_id": "zerodaybrief-latest",
-      "source_name": "ZeroDay Brief",
-      "sources": [
-        {
-          "id": "zerodaybrief-latest",
-          "name": "ZeroDay Brief",
-          "url": "https://zerodaybrief.com/story/3495"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: backdoor",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-159651"
-      ],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Linux",
-        "Ubuntu",
-        "Debian"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-26T08:00:18Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
-    },
-    {
-      "id": "ae7e46dbea821d3f",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-26T06:46:11Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "b1b86a7fbec937cb",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: rce"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-25T22:10:54Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "b06e0d0936265cd6",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "WordPress"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-25T18:28:52Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "29356c40f4d45a35",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "source_id": "thehackernews",
-      "source_name": "The Hacker News",
-      "sources": [
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Exchange"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-25T17:19:21Z",
       "first_seen_at": "2026-12-29T11:04:31Z"
     }
   ]
