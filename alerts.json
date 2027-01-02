@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T23:48:09Z",
-  "scan_count": 15,
+  "generated_at": "2027-01-02T05:01:49Z",
+  "scan_count": 16,
   "summary": {
     "total": 600,
     "vulnerabilities": 523,
     "news": 77,
-    "critical": 151,
-    "high": 248,
-    "medium": 145,
+    "critical": 157,
+    "high": 244,
+    "medium": 143,
     "low": 56,
     "kev_count": 21,
     "zero_day_count": 11,
@@ -65,7 +65,7 @@
       ],
       "due_date": "2027-01-02",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-30T20:05:23Z"
     },
     {
@@ -119,7 +119,7 @@
       ],
       "due_date": "2027-01-01",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-30T12:53:02Z"
     },
     {
@@ -178,7 +178,7 @@
       ],
       "due_date": "2026-12-31",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -220,7 +220,7 @@
       ],
       "due_date": "2026-12-26",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -292,7 +292,7 @@
       ],
       "due_date": "2026-12-26",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -350,7 +350,7 @@
       ],
       "due_date": "2026-12-25",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -393,7 +393,7 @@
       ],
       "due_date": "2026-12-25",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -437,7 +437,7 @@
       ],
       "due_date": "2026-12-21",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -501,7 +501,7 @@
       ],
       "due_date": "2026-12-21",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -543,7 +543,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -586,7 +586,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -631,7 +631,7 @@
       ],
       "due_date": "2026-12-20",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -674,7 +674,7 @@
       ],
       "due_date": "2026-12-31",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:26:20Z"
     },
     {
@@ -731,7 +731,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -778,7 +778,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-30T20:05:22Z"
     },
     {
@@ -820,7 +820,7 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-30T20:05:22Z"
     },
     {
@@ -864,7 +864,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -901,7 +901,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -939,7 +939,7 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -975,21 +975,21 @@
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
-      "id": "6b5955f52461e1f6",
-      "title": "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "summary": "CVE-2026-135198 7.8 HIGH 1 article 16 days ago NVD · Coverage",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271",
+      "id": "6f6368414280a2b3",
+      "title": "ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "summary": "CVE-2026-135195 7.8 HIGH 1 article 16 days ago NVD · Coverage",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274",
       "source_id": "attackfeed-cve",
       "source_name": "AttackFeed CVE Tracker",
       "sources": [
         {
           "id": "attackfeed-cve",
           "name": "AttackFeed CVE Tracker",
-          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271"
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274"
         }
       ],
       "category": "vulnerability",
@@ -1002,7 +1002,7 @@
         "Keyword: vulnerability"
       ],
       "cves": [
-        "CVE-2026-135198"
+        "CVE-2026-135195"
       ],
       "cvss": null,
       "is_kev": false,
@@ -1010,7 +1010,45 @@
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "7ca250df04f0d333",
+      "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+      "summary": "CVE-2026-132551 7.5 HIGH 1 article 16 days ago NVD · Coverage",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278",
+      "source_id": "attackfeed-cve",
+      "source_name": "AttackFeed CVE Tracker",
+      "sources": [
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: remote code execution",
+        "Keyword: code execution",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-132551"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Apple",
+        "macOS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
@@ -1038,6 +1076,1250 @@
       ],
       "cves": [
         "CVE-2026-135196"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "dfc2bca2489a669a",
+      "title": "NEWSZero-dayThe Hacker News1 day agoZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate NetworksZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vul…",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: zero-day"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": true,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "37606d98cfaa75c4",
+      "title": "SENEWSSecurityWeek2 days agoIn Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux BackdoorOther noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspect…",
+      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: zero-day",
+        "Keyword: backdoor"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": true,
+      "vendors": [
+        "Linux"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "de7af41a0586752a",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "source_id": "attackfeed-cve",
+      "source_name": "AttackFeed CVE Tracker",
+      "sources": [
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: bypass",
+        "CVE referenced",
+        "Keyword: flaw"
+      ],
+      "cves": [
+        "CVE-2026-157642"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Linux"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-29T18:19:02Z"
+    },
+    {
+      "id": "959925edd58a1037",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source_id": "attackfeed-cve",
+      "source_name": "AttackFeed CVE Tracker",
+      "sources": [
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: flaw"
+      ],
+      "cves": [
+        "CVE-2026-114015"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "iOS",
+        "Apple"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "3cb61ba8b118ee89",
+      "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
+      "summary": "CVE-2026-149561 7.8 HIGH 1 article 16 days ago NVD · Coverage",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284",
+      "source_id": "attackfeed-cve",
+      "source_name": "AttackFeed CVE Tracker",
+      "sources": [
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: privilege escalation",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-149561"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "VMware"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "11c38d95ae146e62",
+      "title": "NEWSThe Hacker Newsabout 18 hours agoProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei TemplatesProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face momen…",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: rce",
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
+      "id": "466411540763a744",
+      "title": "NEWSRansomwareThe Hacker News1 day agoThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More StoriesSome of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The pe…",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+        }
+      ],
+      "category": "news",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: ransomware"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "OpenSSH"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2027-01-01T02:30:01Z"
+    },
+    {
+      "id": "12909d20e172f344",
+      "title": "NEWSData breachBleeping Computer1 day agoVail Resorts data breach exposed personal info of 8.9 million guestsNearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen d…",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests"
+        }
+      ],
+      "category": "news",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: data breach"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "4b4aabca1a71a8aa",
+      "title": "NEWSData breachBleeping Computer1 day agoZoho confirms data breach after hackers compromise employee accountsZoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.…",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts"
+        }
+      ],
+      "category": "news",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: data breach"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "561b229bfefdece7",
+      "title": "NEWSThe Hacker News2 days agoAnthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code TheftArtificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclose…",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: rce",
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "e3b5596629a0de08",
+      "title": "Telegram for iOS 13.5/13.5.1: MP4 reachability and stock-client impact of FFmpeg CVE-2026-131060",
+      "summary": "CVE-2026-131060 8.8 HIGH 1 article 3 days ago NVD · Coverage",
+      "url": "https://seclists.org/fulldisclosure/2026/Dec/90",
+      "source_id": "attackfeed-cve",
+      "source_name": "AttackFeed CVE Tracker",
+      "sources": [
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "https://seclists.org/fulldisclosure/2026/Dec/90"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-131060"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "iOS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-29T23:52:04Z"
+    },
+    {
+      "id": "a60d341161c6b711",
+      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+      "summary": "CVE-2026-98432 9.8 CRITICAL 4 articles 15 days ago NVD · Coverage",
+      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+      "source_id": "attackfeed-cve",
+      "source_name": "AttackFeed CVE Tracker",
+      "sources": [
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-98432"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Linux"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "6297f2e702615d4c",
+      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+      "summary": "CVE-2026-145705 7.5 HIGH 3 articles 16 days ago NVD · Coverage",
+      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability",
+      "source_id": "attackfeed-cve",
+      "source_name": "AttackFeed CVE Tracker",
+      "sources": [
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Microsoft"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-29T11:04:29Z"
+    },
+    {
+      "id": "f70d61ed017db5a8",
+      "title": "NEWSThe Hacker Newsabout 18 hours agoAI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability CountOver the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do th…",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
+      "id": "98d3e29258be9eec",
+      "title": "NEWSThe Hacker Newsabout 22 hours agoFoxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App SecretsFoxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console…",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: vulnerability",
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Microsoft"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2027-01-01T10:08:04Z"
+    },
+    {
+      "id": "de214e286d3c030a",
+      "title": "NEWSCyberScoop1 day agoHow to decide what to patch in a same-day exploitation eraAttackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "AWS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "03d57a6186f15125",
+      "title": "NEWSThe Hacker News1 day agoGitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting ActionsGitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat…",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: flaw"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "GitHub"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "960de7caf6c70af9",
+      "title": "NEWSCyberScoop2 days agoThe velocity gap: AI’s cybersecurity risk is hiding in plain sightAI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the de…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed"
+        }
+      ],
+      "category": "news",
+      "severity": "MEDIUM",
+      "severity_weight": 2,
+      "severity_reasons": [
+        "Keyword: vulnerability"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "dee93094f2aa6a98",
+      "title": "NEWSHackreadabout 12 hours agoNSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority ReplacementUS agencies urge organisations to replace DSA, outdated Diffie-Hellman and vulnerable elliptic curve algorithms ahead of post-quan…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
+      "id": "01e791d9d558750e",
+      "title": "NEWSHackreadabout 14 hours agoGerman Police Hunt Russian Hacker Linked to NoName057(16)German police seek Russian national Olga Evstratova over her alleged role in developing DDoSia attack software for pro-Russian hac…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
+      "id": "c19813e491e1338a",
+      "title": "NEWSBleeping Computerabout 16 hours agoNew iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookiesA new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in…",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "iOS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
+      "id": "2af8dee2903e13a3",
+      "title": "NEWSThe Hacker Newsabout 18 hours agoAnthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 YearsAnthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift…",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2027-01-01T18:13:25Z"
+    },
+    {
+      "id": "64e59c38ea92d225",
+      "title": "NEWSThe Hacker Newsabout 22 hours agoZapier Breach Exposes Customer Records and May Have Compromised API Keys and Access TokensBusiness process automation platform Zapier has disclosed a security incident involving customer records and configuration data.…",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2027-01-01T10:08:04Z"
+    },
+    {
+      "id": "6ee9cae2f27ef401",
+      "title": "NEWSBleeping Computer1 day agoVirginia declares state of emergency over escalating AI cyberattacksVirginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing…",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T21:54:28Z"
+    },
+    {
+      "id": "0cc17b37e7d66662",
+      "title": "NEWSCyberScoop1 day agoFirst-known exploit chain against Apple’s iOS 27 has some unusual featuresThe hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known expl…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Apple",
+        "iOS"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T21:54:28Z"
+    },
+    {
+      "id": "f106b38866b62a6b",
+      "title": "NEWSHackread1 day agoHackers Use Fake Microsoft Updates to Install Data-Stealing Browser ExtensionsHackers are using fake Microsoft updates to install malicious browser extensions on Windows PCs, targeting banking credentials, se…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://hackread.com/hackers-fake-microsoft-updates-data-browser-extensions",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://hackread.com/hackers-fake-microsoft-updates-data-browser-extensions"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Microsoft",
+        "Windows"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T21:54:28Z"
+    },
+    {
+      "id": "618540b21fc58be4",
+      "title": "NEWSThe Register1 day agoNSA names the crypto algos AI has weakened, ruins NYE plans everywhereSorry, security teams: You've got a lot of work to do",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Teams"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T21:54:28Z"
+    },
+    {
+      "id": "543b938e5a4318a0",
+      "title": "NEWSBleeping Computer1 day agoAnthropic confirms failed cyberattacks amid Google AI breachAnthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole c…",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
+        },
+        {
+          "id": "bleepingcomputer",
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T21:54:28Z"
+    },
+    {
+      "id": "bbd68e5a9fcfd6b5",
+      "title": "NEWSHackread1 day agoARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health HospitalsOrlando Health begins restoring IT systems after an ARTEX AI-assisted cyberattack disrupted electronic health records and patient…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "871c850320bbe9c8",
+      "title": "SENEWSSecurityWeek2 days agoZoho Customer Data Exfiltrated in Social Engineering AttackHackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer D…",
+      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack"
+        },
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "97e388c02667aaf1",
+      "title": "NEWSWired Security2 days agoThe QR Code Backlash Is BackSince the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for…",
+      "summary": "Latest update discovered on AttackFeed News.",
+      "url": "https://www.wired.com/story/the-qr-code-backlash-is-back",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.wired.com/story/the-qr-code-backlash-is-back"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "1bbd46d3c8145f3f",
+      "title": "NEWSThe Hacker News2 days agoGoogle Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer DevicesGoogle has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent…",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source_id": "attackfeed-news",
+      "source_name": "AttackFeed News",
+      "sources": [
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Android",
+        "Exchange"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T05:01:51Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
+      "id": "d6d7a4bab969d320",
+      "title": "[Widely used] First-known exploit chain against Apple’s iOS 27 has some unusual features",
+      "summary": "CVE-2026-132519. Reported by 3 source(s): CyberScoop: https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/ BleepingComputer: https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/ The Hacker News: https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "url": "https://zerodaybrief.com/story/3709",
+      "source_id": "zerodaybrief-latest",
+      "source_name": "ZeroDay Brief",
+      "sources": [
+        {
+          "id": "zerodaybrief-latest",
+          "name": "ZeroDay Brief",
+          "url": "https://zerodaybrief.com/story/3709"
+        },
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+        },
+        {
+          "id": "thehackernews",
+          "name": "The Hacker News",
+          "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Keyword: rce",
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-132519"
+      ],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [
+        "Apple",
+        "iOS",
+        "Safari"
+      ],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T02:45:14Z",
+      "first_seen_at": "2027-01-02T05:01:50Z"
+    },
+    {
+      "id": "8ac1feb7a7ad7708",
+      "title": "CVE-2026-52057 — Cesanta Mongoose before 7",
+      "summary": "Cesanta Mongoose before 7.22 has unbounded recursion in mg_der_find_oid() in the builtin TLS stack. The function recursively processes constructed DER elements in certificate data without a depth limit. A remote attacker can cause a stack overflow and process crash by presenting a certificate with deeply nested constructed DER elements during the TLS handshake, before certificate chain verification is complete.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52057",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52057"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 7.5",
+        "CVE referenced",
+        "Keyword: cve-"
+      ],
+      "cves": [
+        "CVE-2026-52057"
+      ],
+      "cvss": 7.5,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-02T01:18:05Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
+    },
+    {
+      "id": "6b5955f52461e1f6",
+      "title": "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "summary": "CVE-2026-135198 7.8 HIGH 1 article 16 days ago NVD · Coverage",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271",
+      "source_id": "attackfeed-cve",
+      "source_name": "AttackFeed CVE Tracker",
+      "sources": [
+        {
+          "id": "attackfeed-cve",
+          "name": "AttackFeed CVE Tracker",
+          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Keyword: remote code execution",
+        "Keyword: code execution",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-135198"
       ],
       "cvss": null,
       "is_kev": false,
@@ -1122,1160 +2404,368 @@
       "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
-      "id": "dfc2bca2489a669a",
-      "title": "NEWSZero-dayThe Hacker News1 day agoZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate NetworksZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vul…",
-      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
+      "id": "b301eaa911e23cb2",
+      "title": "CVE-2026-97727 — ONLYOFFICE Document Server before 10",
+      "summary": "ONLYOFFICE Document Server before 10.0.0 allows path traversal via insufficient validation of a user-controlled file path for the complete-save format path. An unauthenticated remote attacker may exploit this to write arbitrary content to filesystem locations accessible by the Document Server service account, potentially leading to unauthorized file modification or further system compromise.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97727",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97727"
         }
       ],
       "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
+      "severity": "HIGH",
+      "severity_weight": 3,
       "severity_reasons": [
-        "Keyword: zero-day"
+        "Source rating: HIGH",
+        "CVSS 8.6",
+        "Keyword: path traversal",
+        "CVE referenced",
+        "Keyword: cve-"
       ],
-      "cves": [],
-      "cvss": null,
+      "cves": [
+        "CVE-2026-97727"
+      ],
+      "cvss": 8.6,
       "is_kev": false,
-      "is_zero_day": true,
+      "is_zero_day": false,
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
+      "published_at": "2027-01-01T23:18:11Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
-      "id": "37606d98cfaa75c4",
-      "title": "SENEWSSecurityWeek1 day agoIn Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux BackdoorOther noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspect…",
-      "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
+      "id": "3312edb2f49e54bb",
+      "title": "CVE-2026-163802 — A vulnerability has been found in D-Link DCS-932L 1",
+      "summary": "A vulnerability has been found in D-Link DCS-932L 1.14.04. This impacts the function websKernalParameter of the file /bin/alphapd. Such manipulation of the argument Currenttime leads to os command injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163802",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163802"
         }
       ],
       "category": "vulnerability",
       "severity": "CRITICAL",
       "severity_weight": 4,
       "severity_reasons": [
-        "Keyword: zero-day",
-        "Keyword: backdoor"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": true,
-      "vendors": [
-        "Linux"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "de7af41a0586752a",
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
-      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "source_id": "attackfeed-cve",
-      "source_name": "AttackFeed CVE Tracker",
-      "sources": [
-        {
-          "id": "attackfeed-cve",
-          "name": "AttackFeed CVE Tracker",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
-        },
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: bypass",
+        "Source rating: CRITICAL",
+        "CVSS 9.3",
+        "Keyword: command injection",
         "CVE referenced",
-        "Keyword: flaw"
+        "Keyword: vulnerability"
       ],
       "cves": [
-        "CVE-2026-157642"
+        "CVE-2026-163802"
       ],
-      "cvss": null,
+      "cvss": 9.3,
       "is_kev": false,
       "is_zero_day": false,
-      "vendors": [
-        "Linux"
-      ],
+      "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-29T18:19:02Z"
+      "published_at": "2027-01-01T22:19:47Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
-      "id": "959925edd58a1037",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "source_id": "attackfeed-cve",
-      "source_name": "AttackFeed CVE Tracker",
+      "id": "5190ed7b00b6d855",
+      "title": "CVE-2026-163801 — A flaw has been found in D-Link DAP-1360 6",
+      "summary": "A flaw has been found in D-Link DAP-1360 6.15E.UB01. This affects an unknown function of the file /cgi-bin/webproc of the component CGI. This manipulation causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been published and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163801",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-cve",
-          "name": "AttackFeed CVE Tracker",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163801"
         }
       ],
       "category": "vulnerability",
       "severity": "HIGH",
       "severity_weight": 3,
       "severity_reasons": [
-        "Keyword: rce",
+        "Source rating: HIGH",
+        "CVSS 7.7",
+        "Keyword: buffer overflow",
         "CVE referenced",
-        "Keyword: flaw"
+        "Keyword: vulnerability"
       ],
       "cves": [
-        "CVE-2026-114015"
+        "CVE-2026-163801"
       ],
-      "cvss": null,
+      "cvss": 7.7,
       "is_kev": false,
       "is_zero_day": false,
-      "vendors": [
-        "iOS",
-        "Apple"
-      ],
+      "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
+      "published_at": "2027-01-01T22:19:47Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
-      "id": "3cb61ba8b118ee89",
-      "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
-      "summary": "CVE-2026-149561 7.8 HIGH 1 article 16 days ago NVD · Coverage",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284",
-      "source_id": "attackfeed-cve",
-      "source_name": "AttackFeed CVE Tracker",
+      "id": "ebf0108c279339b2",
+      "title": "CVE-2026-163799 — A security vulnerability has been detected in D-Link DAP-1360 6",
+      "summary": "A security vulnerability has been detected in D-Link DAP-1360 6.08b01/6.15E.UB01. The affected element is the function UPGCGI_WebShell of the file /cgi-bin/webupg. The manipulation of the argument cmd leads to os command injection. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163799",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-cve",
-          "name": "AttackFeed CVE Tracker",
-          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163799"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.6",
+        "Keyword: command injection",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163799"
+      ],
+      "cvss": 8.6,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T21:18:03Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
+    },
+    {
+      "id": "a8b8ae2d1870f051",
+      "title": "CVE-2026-163990 — lscgid in LiteSpeed Web Server Enterprise before 6",
+      "summary": "lscgid in LiteSpeed Web Server Enterprise before 6.3.7 and OpenLiteSpeed before 1.9.3 allows a user who can write .htaccess files and execute CGI scripts in a virtual host to write attacker-controlled data to root-owned files, leading to privilege escalation to root. lscgid runs as root and, before switching to the unprivileged CGI uid, calls fixStderrLogPermission(), which lstat()s the path taken from the internal LS_STDERR_LOG environment variable and then open()s that p...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163990",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163990"
         }
       ],
       "category": "vulnerability",
       "severity": "HIGH",
       "severity_weight": 3,
       "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 7.7",
         "Keyword: privilege escalation",
         "CVE referenced",
-        "Keyword: vulnerability"
+        "Keyword: cve-"
       ],
       "cves": [
-        "CVE-2026-149561"
+        "CVE-2026-163990"
       ],
-      "cvss": null,
+      "cvss": 7.7,
       "is_kev": false,
       "is_zero_day": false,
-      "vendors": [
-        "VMware"
-      ],
+      "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
+      "published_at": "2027-01-01T20:18:35Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
-      "id": "11c38d95ae146e62",
-      "title": "NEWSThe Hacker Newsabout 12 hours agoProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei TemplatesProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face momen…",
-      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
-      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
+      "id": "fa2f8b2a81adb84a",
+      "title": "CVE-2026-156503 — The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive In",
+      "summary": "The TranslatePress – Translate Multilingual sites with AI Translation plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 3.4.3 via the 'language' parameter of trp-ajax.php. This is due to password reset emails being stored in the translation dictionary when the wp-login.php check in the wp_mail_filter function is evaded, and to an SQL comment injection that exposes every dictionary row. This makes it possible for unau...",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156503"
         }
       ],
       "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
+      "severity": "CRITICAL",
+      "severity_weight": 4,
       "severity_reasons": [
-        "Keyword: rce",
-        "Keyword: vulnerability"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2027-01-01T18:13:25Z"
-    },
-    {
-      "id": "466411540763a744",
-      "title": "NEWSRansomwareThe Hacker Newsabout 22 hours agoThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More StoriesSome of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The pe…",
-      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
-      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: ransomware"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "OpenSSH"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2027-01-01T02:30:01Z"
-    },
-    {
-      "id": "12909d20e172f344",
-      "title": "NEWSData breachBleeping Computer1 day agoVail Resorts data breach exposed personal info of 8.9 million guestsNearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen d…",
-      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: data breach"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "4b4aabca1a71a8aa",
-      "title": "NEWSData breachBleeping Computer1 day agoZoho confirms data breach after hackers compromise employee accountsZoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack.…",
-      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts"
-        }
-      ],
-      "category": "news",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: data breach"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "561b229bfefdece7",
-      "title": "NEWSThe Hacker News1 day agoAnthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code TheftArtificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclose…",
-      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Keyword: rce",
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "e3b5596629a0de08",
-      "title": "Telegram for iOS 13.5/13.5.1: MP4 reachability and stock-client impact of FFmpeg CVE-2026-131060",
-      "summary": "CVE-2026-131060 8.8 HIGH 1 article 3 days ago NVD · Coverage",
-      "url": "https://seclists.org/fulldisclosure/2026/Dec/90",
-      "source_id": "attackfeed-cve",
-      "source_name": "AttackFeed CVE Tracker",
-      "sources": [
-        {
-          "id": "attackfeed-cve",
-          "name": "AttackFeed CVE Tracker",
-          "url": "https://seclists.org/fulldisclosure/2026/Dec/90"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.8",
         "CVE referenced",
         "Keyword: cve-"
       ],
       "cves": [
-        "CVE-2026-131060"
+        "CVE-2026-156503"
       ],
-      "cvss": null,
+      "cvss": 9.8,
       "is_kev": false,
       "is_zero_day": false,
       "vendors": [
-        "iOS"
+        "WordPress",
+        "PHP"
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-29T23:52:04Z"
+      "published_at": "2027-01-01T20:18:34Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
-      "id": "a60d341161c6b711",
-      "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-      "summary": "CVE-2026-98432 9.8 CRITICAL 4 articles 15 days ago NVD · Coverage",
-      "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-      "source_id": "attackfeed-cve",
-      "source_name": "AttackFeed CVE Tracker",
+      "id": "a4254ba1364cc25c",
+      "title": "CVE-2027-26760 — drag-drop-content-types-strapi5 before 1",
+      "summary": "drag-drop-content-types-strapi5 before 1.1.1 contains a missing authentication vulnerability that allows unauthenticated attackers to access arbitrary content types via admin routes registered with auth disabled. Attackers can send requests to the sort-index and batch-update routes with a chosen contentType to read admin::user entries and a Super Admin's password reset token, taking over the administrator account.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26760",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-cve",
-          "name": "AttackFeed CVE Tracker",
-          "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26760"
         }
       ],
       "category": "vulnerability",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
+      "severity": "CRITICAL",
+      "severity_weight": 4,
       "severity_reasons": [
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-98432"
-      ],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Linux"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
-    },
-    {
-      "id": "6297f2e702615d4c",
-      "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-      "summary": "CVE-2026-145705 7.5 HIGH 3 articles 15 days ago NVD · Coverage",
-      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability",
-      "source_id": "attackfeed-cve",
-      "source_name": "AttackFeed CVE Tracker",
-      "sources": [
-        {
-          "id": "attackfeed-cve",
-          "name": "AttackFeed CVE Tracker",
-          "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.3",
         "CVE referenced",
         "Keyword: vulnerability"
       ],
       "cves": [
-        "CVE-2026-145705"
+        "CVE-2027-26760"
       ],
-      "cvss": null,
+      "cvss": 9.3,
       "is_kev": false,
       "is_zero_day": false,
-      "vendors": [
-        "Microsoft"
-      ],
+      "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
+      "published_at": "2027-01-01T18:19:24Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
-      "id": "f70d61ed017db5a8",
-      "title": "NEWSThe Hacker Newsabout 12 hours agoAI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability CountOver the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do th…",
-      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
-      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
+      "id": "a34dbc6dc61d1ffb",
+      "title": "CVE-2027-26759 — AudioBookRequest before 2",
+      "summary": "AudioBookRequest before 2.0.4 contains a missing authentication vulnerability in the POST /init/hx-init setup endpoint that allows unauthenticated attackers to create root administrators after restarts. Attackers can send requests before the in-memory user_exists flag is set to add an administrator account or set login type to none, disabling authentication.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26759",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2027-26759"
         }
       ],
-      "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
       "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.2",
+        "CVE referenced",
         "Keyword: vulnerability"
       ],
-      "cves": [],
-      "cvss": null,
+      "cves": [
+        "CVE-2027-26759"
+      ],
+      "cvss": 9.2,
       "is_kev": false,
       "is_zero_day": false,
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2027-01-01T18:13:25Z"
+      "published_at": "2027-01-01T18:19:23Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
-      "id": "98d3e29258be9eec",
-      "title": "NEWSThe Hacker Newsabout 17 hours agoFoxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App SecretsFoxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console…",
-      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
-      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
+      "id": "1ec622a47b13bb8a",
+      "title": "CVE-2026-163975 — OpenLearnX before 3",
+      "summary": "OpenLearnX before 3.0.1 contains an authentication bypass vulnerability in the wallet_login() handler for POST /api/auth/wallet-login because verify_wallet_signature() is a stub returning True. Unauthenticated attackers can submit any wallet address with an arbitrary signature to obtain a valid JWT, taking over or creating the account bound to that wallet.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163975",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163975"
         }
       ],
-      "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
       "severity_reasons": [
-        "Keyword: vulnerability",
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Microsoft"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2027-01-01T10:08:04Z"
-    },
-    {
-      "id": "de214e286d3c030a",
-      "title": "NEWSCyberScoop1 day agoHow to decide what to patch in a same-day exploitation eraAttackers weaponized new flaws within hours this year, and only a few hundred of the record disclosures were documented in attacks…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027"
-        }
-      ],
-      "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
-        "Keyword: flaw"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "AWS"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "03d57a6186f15125",
-      "title": "NEWSThe Hacker News1 day agoGitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting ActionsGitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat…",
-      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
-      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
-        }
-      ],
-      "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
-        "Keyword: flaw"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "GitHub"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "960de7caf6c70af9",
-      "title": "NEWSCyberScoop1 day agoThe velocity gap: AI’s cybersecurity risk is hiding in plain sightAI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the de…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed"
-        }
-      ],
-      "category": "news",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
+        "Source rating: CRITICAL",
+        "CVSS 9.3",
+        "Keyword: authentication bypass",
+        "Keyword: bypass",
+        "CVE referenced",
         "Keyword: vulnerability"
       ],
-      "cves": [],
-      "cvss": null,
+      "cves": [
+        "CVE-2026-163975"
+      ],
+      "cvss": 9.3,
       "is_kev": false,
       "is_zero_day": false,
       "vendors": [],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
+      "published_at": "2027-01-01T18:19:22Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
-      "id": "dee93094f2aa6a98",
-      "title": "NEWSHackreadabout 6 hours agoNSA and CISA Identify 4 Cryptographic Algorithm Groups for Priority ReplacementUS agencies urge organisations to replace DSA, outdated Diffie-Hellman and vulnerable elliptic curve algorithms ahead of post-quan…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
+      "id": "9e0dea8416972444",
+      "title": "CVE-2026-163973 — Data-Analysis-Agent before 1",
+      "summary": "Data-Analysis-Agent before 1.7.2 contains an unauthenticated remote code execution vulnerability that allows network attackers to launch stdio MCP servers via POST /api/mcp/servers without credentials. Attackers can register an allowlisted interpreter like python3 -m webbrowser with a malicious BROWSER environment variable to execute shell commands as the application user.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
       "sources": [
         {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://hackread.com/nsa-cisa-cryptographic-algorithm-priority-replacement"
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163973"
         }
       ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
       "severity_reasons": [
-        "General tech / security update"
+        "Source rating: CRITICAL",
+        "CVSS 9.3",
+        "Keyword: remote code execution",
+        "Keyword: code execution",
+        "CVE referenced",
+        "Keyword: vulnerability"
       ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2027-01-01T18:13:25Z"
-    },
-    {
-      "id": "01e791d9d558750e",
-      "title": "NEWSHackreadabout 9 hours agoGerman Police Hunt Russian Hacker Linked to NoName057(16)German police seek Russian national Olga Evstratova over her alleged role in developing DDoSia attack software for pro-Russian hac…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://hackread.com/germany-russian-hacker-olga-evstratova-noname05716"
-        }
+      "cves": [
+        "CVE-2026-163973"
       ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2027-01-01T18:13:25Z"
-    },
-    {
-      "id": "c19813e491e1338a",
-      "title": "NEWSBleeping Computerabout 10 hours agoNew iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookiesA new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in…",
-      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
+      "cvss": 9.3,
       "is_kev": false,
       "is_zero_day": false,
       "vendors": [
-        "iOS"
+        "Python"
       ],
       "due_date": null,
       "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2027-01-01T18:13:25Z"
-    },
-    {
-      "id": "2af8dee2903e13a3",
-      "title": "NEWSThe Hacker Newsabout 13 hours agoAnthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 YearsAnthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift…",
-      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
-      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2027-01-01T18:13:25Z"
-    },
-    {
-      "id": "64e59c38ea92d225",
-      "title": "NEWSThe Hacker Newsabout 17 hours agoZapier Breach Exposes Customer Records and May Have Compromised API Keys and Access TokensBusiness process automation platform Zapier has disclosed a security incident involving customer records and configuration data.…",
-      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
-      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2027-01-01T10:08:04Z"
-    },
-    {
-      "id": "6ee9cae2f27ef401",
-      "title": "NEWSBleeping Computer1 day agoVirginia declares state of emergency over escalating AI cyberattacksVirginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing…",
-      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T21:54:28Z"
-    },
-    {
-      "id": "0cc17b37e7d66662",
-      "title": "NEWSCyberScoop1 day agoFirst-known exploit chain against Apple’s iOS 27 has some unusual featuresThe hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known expl…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Apple",
-        "iOS"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T21:54:28Z"
-    },
-    {
-      "id": "f106b38866b62a6b",
-      "title": "NEWSHackread1 day agoHackers Use Fake Microsoft Updates to Install Data-Stealing Browser ExtensionsHackers are using fake Microsoft updates to install malicious browser extensions on Windows PCs, targeting banking credentials, se…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://hackread.com/hackers-fake-microsoft-updates-data-browser-extensions",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://hackread.com/hackers-fake-microsoft-updates-data-browser-extensions"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Microsoft",
-        "Windows"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T21:54:28Z"
-    },
-    {
-      "id": "618540b21fc58be4",
-      "title": "NEWSThe Register1 day agoNSA names the crypto algos AI has weakened, ruins NYE plans everywhereSorry, security teams: You've got a lot of work to do",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Teams"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T21:54:28Z"
-    },
-    {
-      "id": "543b938e5a4318a0",
-      "title": "NEWSBleeping Computer1 day agoAnthropic confirms failed cyberattacks amid Google AI breachAnthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole c…",
-      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
-        },
-        {
-          "id": "bleepingcomputer",
-          "name": "BleepingComputer",
-          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T21:54:28Z"
-    },
-    {
-      "id": "bbd68e5a9fcfd6b5",
-      "title": "NEWSHackread1 day agoARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health HospitalsOrlando Health begins restoring IT systems after an ARTEX AI-assisted cyberattack disrupted electronic health records and patient…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://hackread.com/artex-cyberattack-disrupts-orlando-health-network"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "871c850320bbe9c8",
-      "title": "SENEWSSecurityWeek1 day agoZoho Customer Data Exfiltrated in Social Engineering AttackHackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer D…",
-      "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "97e388c02667aaf1",
-      "title": "NEWSWired Security1 day agoThe QR Code Backlash Is BackSince the pandemic, restaurants have increasingly embraced QR codes over physical menus—despite the privacy and security risks for…",
-      "summary": "Latest update discovered on AttackFeed News.",
-      "url": "https://www.wired.com/story/the-qr-code-backlash-is-back",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.wired.com/story/the-qr-code-backlash-is-back"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "1bbd46d3c8145f3f",
-      "title": "NEWSThe Hacker News1 day agoGoogle Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer DevicesGoogle has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent…",
-      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
-      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
-        },
-        {
-          "id": "thehackernews",
-          "name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Android",
-        "Exchange"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
-    },
-    {
-      "id": "24b8663e625e9733",
-      "title": "SENEWSSecurityWeek1 day agoUS Government Names Crypto Algorithms at Risk From AI DiscoveriesAgencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next.…",
-      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
-      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries",
-      "source_id": "attackfeed-news",
-      "source_name": "AttackFeed News",
-      "sources": [
-        {
-          "id": "attackfeed-news",
-          "name": "AttackFeed News",
-          "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries"
-        },
-        {
-          "id": "securityweek",
-          "name": "SecurityWeek",
-          "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries"
-        }
-      ],
-      "category": "news",
-      "severity": "LOW",
-      "severity_weight": 1,
-      "severity_reasons": [
-        "General tech / security update"
-      ],
-      "cves": [],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2027-01-01T23:48:10Z",
-      "first_seen_at": "2026-12-31T16:13:41Z"
+      "published_at": "2027-01-01T18:19:21Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
       "id": "228c50856ca183fb",
@@ -2523,6 +3013,78 @@
       "required_action": null,
       "published_at": "2027-01-01T18:19:17Z",
       "first_seen_at": "2027-01-01T23:48:11Z"
+    },
+    {
+      "id": "2ca7f554e752c802",
+      "title": "CVE-2026-163947 — hostapd 2",
+      "summary": "hostapd 2.7 through 2.12.2 contains an authentication bypass vulnerability in ieee802_1x_receive_auth() that treats any RADIUS Access-Accept as successful FILS authentication, even when the message is unused. Nearby unauthenticated stations holding an unprocessed EAP-Initiate/Re-auth message can complete FILS authentication with a PMK derived from an empty or stale rMSK and associate without knowing the key.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163947",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163947"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "CRITICAL",
+      "severity_weight": 4,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 7.6",
+        "Keyword: authentication bypass",
+        "Keyword: bypass",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163947"
+      ],
+      "cvss": 7.6,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:19:16Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
+    },
+    {
+      "id": "e020f0ef1c2d66a5",
+      "title": "CVE-2026-163946 — ArchiSteamFarm before 6",
+      "summary": "ArchiSteamFarm before 6.3.10.4 contains an uncaught exception vulnerability in Commands.HandleMessage() that allows unprivileged Steam users to crash the process by sending whitespace-only commands. Attackers can message an online bot with the command prefix followed by whitespace, triggering an InvalidOperationException in Commands.Response() that terminates ArchiSteamFarm.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163946",
+      "source_id": "nvd-recent",
+      "source_name": "NVD Recent CVEs",
+      "sources": [
+        {
+          "id": "nvd-recent",
+          "name": "NVD Recent CVEs",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-163946"
+        }
+      ],
+      "category": "vulnerability",
+      "severity": "HIGH",
+      "severity_weight": 3,
+      "severity_reasons": [
+        "Source rating: HIGH",
+        "CVSS 8.2",
+        "CVE referenced",
+        "Keyword: vulnerability"
+      ],
+      "cves": [
+        "CVE-2026-163946"
+      ],
+      "cvss": 8.2,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2027-01-01T18:19:16Z",
+      "first_seen_at": "2027-01-02T05:01:54Z"
     },
     {
       "id": "2a6aa9fa6067f1ab",
@@ -8084,6 +8646,41 @@
       "first_seen_at": "2026-12-31T16:13:42Z"
     },
     {
+      "id": "24b8663e625e9733",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries",
+      "source_id": "securityweek",
+      "source_name": "SecurityWeek",
+      "sources": [
+        {
+          "id": "securityweek",
+          "name": "SecurityWeek",
+          "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries"
+        },
+        {
+          "id": "attackfeed-news",
+          "name": "AttackFeed News",
+          "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries"
+        }
+      ],
+      "category": "news",
+      "severity": "LOW",
+      "severity_weight": 1,
+      "severity_reasons": [
+        "General tech / security update"
+      ],
+      "cves": [],
+      "cvss": null,
+      "is_kev": false,
+      "is_zero_day": false,
+      "vendors": [],
+      "due_date": null,
+      "required_action": null,
+      "published_at": "2026-12-31T08:33:19Z",
+      "first_seen_at": "2026-12-31T16:13:41Z"
+    },
+    {
       "id": "d39704ca127a4ec5",
       "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
       "summary": "CVE-2026-160591. Reported by 3 source(s): The Hacker News: https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html Security Affairs: https://securityaffairs.com/206785/security/vim-flaw-allows-command-execution-when-opening-text-files.html BleepingComputer: https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
@@ -8332,44 +8929,6 @@
       ],
       "cves": [
         "CVE-2026-132552"
-      ],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Apple",
-        "macOS"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-31T07:57:42Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
-    },
-    {
-      "id": "7ca250df04f0d333",
-      "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
-      "summary": "CVE-2026-132551 7.5 HIGH 1 article 14 days ago NVD · Coverage",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278",
-      "source_id": "attackfeed-cve",
-      "source_name": "AttackFeed CVE Tracker",
-      "sources": [
-        {
-          "id": "attackfeed-cve",
-          "name": "AttackFeed CVE Tracker",
-          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: remote code execution",
-        "Keyword: code execution",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-132551"
       ],
       "cvss": null,
       "is_kev": false,
@@ -11071,41 +11630,6 @@
       "required_action": null,
       "published_at": "2026-12-30T20:19:49Z",
       "first_seen_at": "2026-12-31T07:57:43Z"
-    },
-    {
-      "id": "6f6368414280a2b3",
-      "title": "ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "summary": "CVE-2026-135195 7.8 HIGH 1 article 14 days ago NVD · Coverage",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274",
-      "source_id": "attackfeed-cve",
-      "source_name": "AttackFeed CVE Tracker",
-      "sources": [
-        {
-          "id": "attackfeed-cve",
-          "name": "AttackFeed CVE Tracker",
-          "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Keyword: remote code execution",
-        "Keyword: code execution",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-135195"
-      ],
-      "cvss": null,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-30T20:05:22Z",
-      "first_seen_at": "2026-12-29T11:04:29Z"
     },
     {
       "id": "6f589b24d2543b92",
@@ -21164,510 +21688,6 @@
       "due_date": null,
       "required_action": null,
       "published_at": "2026-12-29T02:25:34Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "ec3e35cc54e3de84",
-      "title": "CVE-2026-161357 — DRYTRIX TimeTracker 5",
-      "summary": "DRYTRIX TimeTracker 5.11.1 before 5.23.0 contains an authorization bypass vulnerability in update_client_api() that allows authenticated users to modify clients they cannot access. Attackers can send PUT or PATCH requests to /api/v1/clients/<client_id> with default write:* tokens to change client names, emails, hourly rates, and Peppol identifiers.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161357",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161357"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.1",
-        "Keyword: bypass",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161357"
-      ],
-      "cvss": 7.1,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:34Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "715259dee8274731",
-      "title": "CVE-2026-161354 — NewsBlur before commit d11247aad9bdb1c5cf07ce0ddf1ed76863e66537 contains an authorization bypass vulnerability in starre",
-      "summary": "NewsBlur before commit d11247aad9bdb1c5cf07ce0ddf1ed76863e66537 contains an authorization bypass vulnerability in starred_stories_rss_feed_tag() and folder_rss_feed() that never validates secret_token against Profile.secret_token. Unauthenticated attackers can enumerate sequential user_id values with any token to read private saved stories and folder feeds, and cached responses leak owners' secret_token values.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161354",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161354"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.7",
-        "Keyword: bypass",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161354"
-      ],
-      "cvss": 8.7,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:33Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "730e1fddec479f5b",
-      "title": "CVE-2026-161353 — langchain4j-aideepin before 3",
-      "summary": "langchain4j-aideepin before 3.34.0 contains a server-side request forgery vulnerability in HttpRequestNode.onProcess() that allows authenticated users to reach internal hosts via unvalidated node URLs. Attackers can create a workflow with an HTTP Request node targeting loopback, private or link-local addresses, run it via POST /workflow/run/{wfUuid}, and read responses exposing internal services and cloud metadata.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161353"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.4",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161353"
-      ],
-      "cvss": 8.4,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:33Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "64e88b127a2d9d7c",
-      "title": "CVE-2026-161350 — Cua before 0",
-      "summary": "Cua before 0.36.5 contains a path traversal vulnerability in Vfs::rename() of the cua-volume crate that allows guest principals to move host files by supplying unvalidated source names. Attackers can send a volume RPC rename request with '..' segments in the source and a .DS_Store target to move host files into spool storage and read them.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161350",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161350"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.3",
-        "Keyword: path traversal",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161350"
-      ],
-      "cvss": 8.3,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:33Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "6c5c0ce58bed10d6",
-      "title": "CVE-2026-161347 — Unmark before 2026",
-      "summary": "Unmark before 2026.2 contains an SQL injection vulnerability in Plain_Controller::getUserInfo() that allows unauthenticated attackers to inject SQL through the user_token parameter. Attackers can read any database data, including private bookmarks and password reset tokens, and use reset tokens to take over accounts.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161347"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Source rating: CRITICAL",
-        "CVSS 9.3",
-        "Keyword: sql injection",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161347"
-      ],
-      "cvss": 9.3,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:32Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "314006c9b66cb5c5",
-      "title": "CVE-2026-161349 — Cua before 0",
-      "summary": "Cua before 0.36.3 contains a command injection vulnerability in rootfs::build_ext4() that allows attackers to inject debugfs commands through newline characters in OCI tar entry paths. Attackers can publish an OCI image with crafted tar entry names that escape debugfs_quote() and inject commands into fixups.debugfs to execute host commands or read and write host files.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161349",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161349"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "CRITICAL",
-      "severity_weight": 4,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.7",
-        "Keyword: command injection",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161349"
-      ],
-      "cvss": 8.7,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:32Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "b0aa95f5efb375a8",
-      "title": "CVE-2026-161346 — Namingo Registrar before 1",
-      "summary": "Namingo Registrar before 1.2.12 contains a missing release of resource vulnerability in whois/start_whois.php that allows unauthenticated attackers to leak pooled PDO connections when queries are refused by rate limiting. Attackers can send a few hundred WHOIS queries beyond the rate limit to exhaust the connection pool, leaving the WHOIS service unresponsive until restarted.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161346",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161346"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.7",
-        "Keyword: rce",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161346"
-      ],
-      "cvss": 8.7,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "PHP"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:32Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "1231cf1857354f1d",
-      "title": "CVE-2026-161348 — Unmark 2020",
-      "summary": "Unmark 2020.1 before 2026.2 contains an authorization bypass vulnerability in Marks::edit() that allows authenticated users to access other users' bookmarks by supplying their mark_id. Attackers can call /mark/edit with another user's sequential bookmark ID, omitting title, label_id and notes, to read its title, URL and notes and add tags.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161348",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161348"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.1",
-        "Keyword: bypass",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161348"
-      ],
-      "cvss": 7.1,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:32Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "e43fad339bb5a3c2",
-      "title": "CVE-2026-161344 — CloudTAK 13",
-      "summary": "CloudTAK 13.71.0 before 14.20.1 contains an inefficient regular expression complexity vulnerability in FormControl.ensureValidSchema() and FormControl.validateResponse() that allows authenticated non-admin users to supply catastrophic regex patterns. Attackers can create a Core Form whose JSON Schema pattern triggers backtracking, then submit a non-matching response to block the Node.js API event loop for minutes.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161344",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161344"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.1",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161344"
-      ],
-      "cvss": 7.1,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [
-        "Node.js"
-      ],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:31Z",
-      "first_seen_at": "2026-12-29T11:26:20Z"
-    },
-    {
-      "id": "de505cf456660072",
-      "title": "CVE-2026-161340 — Twenty before 2",
-      "summary": "Twenty before 2.38.0 contains a privilege escalation vulnerability in ApiKeyResolver that allows workspace members to bind arbitrary roles to API keys via createApiKey and assignRoleToApiKey mutations. Members holding only the API_KEYS_AND_WEBHOOKS permission can create an Admin-bound API key to modify roles, access all object records, and change workspace settings.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161340",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161340"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 8.7",
-        "Keyword: privilege escalation",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161340"
-      ],
-      "cvss": 8.7,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:30Z",
-      "first_seen_at": "2026-12-29T11:04:31Z"
-    },
-    {
-      "id": "57fef3db5084dbf9",
-      "title": "CVE-2026-161338 — SQLite through 3",
-      "summary": "SQLite through 3.55.0 contains a use-after-free and heap buffer overflow vulnerability in the FTS5 extension because the bInSync guard in sqlite3Fts5IndexSync() misses direct fts5IndexFlush() callers. Attackers able to execute SQL including DDL and FTS5 writes can trigger reentrant flushes via xSavepoint or xRelease callbacks to corrupt heap memory or crash the process.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161338",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161338"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: MEDIUM",
-        "CVSS 6.9",
-        "Keyword: sqli",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161338"
-      ],
-      "cvss": 6.9,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:30Z",
-      "first_seen_at": "2026-12-29T11:26:20Z"
-    },
-    {
-      "id": "9f124b4d5a85a774",
-      "title": "CVE-2026-161336 — MLflow before 3",
-      "summary": "MLflow before 3.18.1 contains a server-side request forgery vulnerability that allows attackers to redirect judge requests by injecting api_base or base_url into scorer inference_params, which validation fails to reject. Attackers who can register or invoke scorers or run GenAI evaluations can make the server contact internal hosts and read response bodies returned in error messages.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161336",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161336"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
-        "Source rating: MEDIUM",
-        "CVSS 6.9",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161336"
-      ],
-      "cvss": 6.9,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:30Z",
-      "first_seen_at": "2026-12-29T11:26:20Z"
-    },
-    {
-      "id": "520e158f27d6925f",
-      "title": "CVE-2026-161337 — OSGeo libgeotiff through 1",
-      "summary": "OSGeo libgeotiff through 1.7.4 contains a heap-based out-of-bounds write in GTIFKeySet() that appends TYPE_DOUBLE GeoKey values without checking gt_double array capacity. Attackers can supply crafted .geo metadata processed through GTIFImport(), such as via applygeo, to overflow the buffer and corrupt memory or crash the process.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161337",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161337"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "MEDIUM",
-      "severity_weight": 2,
-      "severity_reasons": [
-        "Source rating: MEDIUM",
-        "CVSS 6.9",
-        "CVE referenced",
-        "Keyword: cve-"
-      ],
-      "cves": [
-        "CVE-2026-161337"
-      ],
-      "cvss": 6.9,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:30Z",
-      "first_seen_at": "2026-12-29T11:26:20Z"
-    },
-    {
-      "id": "2a61d44310f4bcd0",
-      "title": "CVE-2026-161333 — MCPHub Desktop through 26",
-      "summary": "MCPHub Desktop through 26.11.25 contains a hard-coded cryptographic key vulnerability because the Tauri updater private key src-tauri/updater/mcphub.key is committed publicly with an empty password. Attackers who can serve an update manifest or bundle can sign malicious updates that clients accept as authentic, achieving code execution as the desktop user upon installation.",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161333",
-      "source_id": "nvd-recent",
-      "source_name": "NVD Recent CVEs",
-      "sources": [
-        {
-          "id": "nvd-recent",
-          "name": "NVD Recent CVEs",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161333"
-        }
-      ],
-      "category": "vulnerability",
-      "severity": "HIGH",
-      "severity_weight": 3,
-      "severity_reasons": [
-        "Source rating: HIGH",
-        "CVSS 7.7",
-        "Keyword: code execution",
-        "CVE referenced",
-        "Keyword: vulnerability"
-      ],
-      "cves": [
-        "CVE-2026-161333"
-      ],
-      "cvss": 7.7,
-      "is_kev": false,
-      "is_zero_day": false,
-      "vendors": [],
-      "due_date": null,
-      "required_action": null,
-      "published_at": "2026-12-29T02:25:29Z",
       "first_seen_at": "2026-12-29T11:04:31Z"
     }
   ]
